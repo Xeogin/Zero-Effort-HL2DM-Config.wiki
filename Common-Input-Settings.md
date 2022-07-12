@@ -10,6 +10,7 @@ This page is WIP.
 # Weapon Selection
 
 All weapons can be equipped without using the weapon selector with a bind:
+
 `bind g "use weapon_frag"`
 
 ### Special Equip
