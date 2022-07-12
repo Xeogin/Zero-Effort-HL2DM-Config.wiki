@@ -18,3 +18,8 @@
 * **fps_max 300 -** Max game framerate; affects input Def. 300
 * **mat_hdr_enabled -** HDR improves model visibility. 1 or 2 recommended
 * **mat_monitorgamma 1.6** - Sets gamma to CRT value, the lowest (brightest) possible without cheats Def. 2.2 [mat_monitorgamma_tv_* commands are more flexible]
+
+# Misc.
+* **con_enable 1** - Enables console if it wasn't set as a launch option Def. 0
+* **cl_logofile "materials/vgui/logos/spray_name_here.vtf" -** Spray File [I think this is here due to HL2:DM forgetting it? Can't remember.]
+* **snd_mute_losefocus 1** - Disable game sound if minimalised (Stops odd sound behaviours in Windows 10)
