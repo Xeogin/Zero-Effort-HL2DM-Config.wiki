@@ -1,10 +1,10 @@
 # Download Settings & Security
-cl_disablehtmlmotd 1 - Disables the webpage HTML add-on for Server MOTD's as they contain annoyances and are vulnerable to browser exploits. Def. 0
-cl_playerspraydisable 1 - Disable viewing player sprays Def. 0
-cl_downloadfilter mapsonly - Skips over server stuff that can massively increase join times Def. "all" [Choices: all/nosounds/mapsonly/none]
+* **cl_disablehtmlmotd 1 -** Disables the webpage HTML add-on for Server MOTD's as they contain annoyances and are vulnerable to browser exploits. Def. 0
+* **cl_playerspraydisable 1 -** Disable viewing player sprays Def. 0
+* **cl_downloadfilter mapsonly -** Skips over server stuff that can massively increase join times Def. "all" [Choices: all/nosounds/mapsonly/none]
 
 # Gameplay Preferences
-hud_fastswitch 1 - Removes the HUD element that opens a weapon category bind is pressed, causing a delay Def. 0
-hud_quickinfo 1 - Removes health and ammo counter near the crosshair, which causes clutter, and also isn't centered Def. 0
-cl_autowepswitch 0 - revents picking up weapons from the ground, aside from the bug when you pick up ammo for an empty weapon Def. 1
-cl_defaultweapon weapon_frag - Spawn holding grenades instead of the SMG Def. "weapon_smg1"
+**hud_fastswitch 1 -** Removes the HUD element that opens a weapon category bind is pressed, causing a delay Def. 0
+**hud_quickinfo 1 -** Removes health and ammo counter near the crosshair, which causes clutter, and also isn't centered Def. 0
+**cl_autowepswitch 0 -** revents picking up weapons from the ground, aside from the bug when you pick up ammo for an empty weapon Def. 1
+**cl_defaultweapon weapon_frag -** Spawn holding grenades instead of the SMG Def. "weapon_smg1"
