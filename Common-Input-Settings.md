@@ -19,4 +19,6 @@ All weapons can be equipped without using the weapon selector with a bind:
 
 # Weapon Slots
 
-Weapon slots should be avoided, if possible. `slot1` cycles in the order Crowbar > Stun Stick > Phys Gun
+Weapon slots should be avoided, if possible.
+
+`slot1` cycles in the order Crowbar > Stun Stick > Phys Gun; which is useful in team games to equip your faction's melee weapon.
