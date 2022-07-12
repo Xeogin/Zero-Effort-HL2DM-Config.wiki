@@ -1,4 +1,6 @@
-This page is WIP.
+This are the game's main settings that are commonly part of people's autoexec.
+
+This page is a WIP.
 
 # Download Settings & Security
 * **cl_disablehtmlmotd 1 -** Disables the webpage HTML add-on for Server MOTD's as they contain annoyances and are vulnerable to browser exploits. Def. 0
