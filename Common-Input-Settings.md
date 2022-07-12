@@ -25,8 +25,64 @@ Weapon slots should be avoided, if possible.
 
 # Weapon Interaction
 
-* "+reload" - Reload your weapon
-* "toggle_zoom" - Unlike hold to zoom, Toggle Zoom allows shooting while firing (an alias can be created to use toggle zoom as a hold-to-toggle)
-bind "MOUSE1" "+attack" - Primary Fire
-bind "MOUSE2" "+attack2" - Secondary Fire
+* **"+reload" -** Reload your weapon
+* **"toggle_zoom" -** Unlike hold to zoom, Toggle Zoom allows shooting while firing (an alias can be created to use toggle zoom as a hold-to-toggle)
 
+* bind "MOUSE1" "+attack" - Primary Fire
+* bind "MOUSE2" "+attack2" - Secondary Fire
+
+
+***
+
+### Mess Below!
+
+// Movement Binds
+bind "a" "+moveleft"		// Strafe Left
+bind "d" "+moveright"		// Strafe Right
+bind "s" "+back"			// Move Backward
+bind "w" "+forward"			// Move Forward
+bind "SPACE" "+jump"		// Jump
+bind "SHIFT" "+speed" 		// Sprint
+bind "CTRL" "+duck"			// Crouch
+
+// Mouse Wheel; spamming jump commands
+bind "MWHEELUP" "+jump"		// Scroll Up
+bind "MWHEELDOWN" "+jump"	// Scroll Down
+
+// Player Interaction Binds
+bind "e" "+use" 				// Use Key
+bind "t" "impulse 201" 			// Spray Logo
+
+bind "MOUSE5" "impulse 100" 	// Flashlight Toggle (on servers with flashlight enabled)
+
+// Communication
+bind "u" "messagemode2" 		// All chat
+bind "y" "messagemode" 			// Team chat
+
+bind "MOUSE4" "+voicerecord"	// Push to talk
+bind "k" "VoiceToggle"			// Toggle to talk (alias)
+
+// Misc. Binds
+bind "F1" "timeleft" 			// Server countdown until the game ends [Getting the time left this way instead of "!timeleft" is preferred, as it won't send it to other players' chat]
+
+bind "`" "toggleconsole" 		// Toggle Console
+bind "TAB" "+showscores" 		// Scoreboard
+
+// Teamchange Binds
+
+bind "F2" "rebelModel; jointeam 3; kill" 		// Join Rebel Team + change to designated (aliased) rebel skin
+bind "F3" "combineModel; jointeam 2; kill" 		// Join Combine Team + change to designated (aliased) combine skin
+bind "F4" "jointeam 1; hud_reloadscheme" 		// Join Spectators + reload HUD (HPH workaround)
+
+// Utility Binds
+bind "UPARROW" "forceFOV"				// FOV chat command
+bindtoggle "LEFTARROW" "cl_showfps"		// Show framerate + current map
+bind "DOWNARROW" "GraphToggle" 			// Toggle net_graph alias
+bindtoggle "RIGHTARROW" "cl_showpos"	// Show map position + velocity (client-side)
+
+// Misc Binds
+bind "F5" "hud_reloadscheme; play weapons\stunstick\spark1.wav" // Refresh HUD elements in case they're stuck; workaround for HPH HUDs
+
+// SP game commands; these can likely be removed
+bind "F6" "save quick" // Quick Save Def. "F5"
+bind "F9" "load quick" // Quick Load
