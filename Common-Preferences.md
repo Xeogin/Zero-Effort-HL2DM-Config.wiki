@@ -8,3 +8,4 @@
 * **hud_quickinfo 1 -** Removes health and ammo counter near the crosshair, which causes clutter, and also isn't centered Def. 0
 * **cl_autowepswitch 0 -** revents picking up weapons from the ground, aside from the bug when you pick up ammo for an empty weapon Def. 1
 * **cl_defaultweapon weapon_frag -** Spawn holding grenades instead of the SMG Def. "weapon_smg1"
+* **cl_playermodel models/humans/group03/female_01.mdl -** Your preferred player model choice, when available. Bug: The game does not respect this setting
