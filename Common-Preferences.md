@@ -11,8 +11,10 @@
 * **cl_playermodel models/humans/group03/female_01.mdl -** Your preferred player model choice, when available. Bug: The game does not respect this setting
 
 # Major Graphical Settings
-mat_setvideomode 1920 1080 0 - Game resolution (X, Y, Window Mode Off/On Boolean)
-mat_antialias 8 - Anti Aliasing (MSAA)
-mat_forceaniso 16 - Anisotropic Filtering
-mat_vsync 0 - Vsync; disabled due to affecting game (i.e. mouse) input
-fps_max 300 - Max game framerate; affects input
+* **mat_setvideomode 1920 1080 0 -** Game resolution (X, Y, Window Mode Off/On Boolean)
+* **mat_antialias 8 -** Anti Aliasing (MSAA)
+* **mat_forceaniso 16 -** Anisotropic Filtering
+* **mat_vsync 0 -** Vsync; disabled due to affecting game (i.e. mouse) input
+* **fps_max 300 -** Max game framerate; affects input Def. 300
+* **mat_hdr_enabled -** HDR improves model visibility. 1 or 2 recommended
+* ** mat_monitorgamma 1.6** - Sets gamma to CRT value, the lowest (brightest) possible without cheats Def. 2.2 [mat_monitorgamma_tv_* commands are more flexible]
