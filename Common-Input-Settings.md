@@ -25,9 +25,8 @@ Weapon slots should be avoided, if possible.
 
 # Weapon Interaction
 
-bind "r" "+reload" - Reload your weapon
-bind "z" "toggle_zoom" - Toggle Zoom [Replaces default zoom, as toggling allows shooting while zoomed on all weapons]
-
+* "+reload" - Reload your weapon
+* "toggle_zoom" - Unlike hold to zoom, Toggle Zoom allows shooting while firing (an alias can be created to use toggle zoom as a hold-to-toggle)
 bind "MOUSE1" "+attack" - Primary Fire
 bind "MOUSE2" "+attack2" - Secondary Fire
 
