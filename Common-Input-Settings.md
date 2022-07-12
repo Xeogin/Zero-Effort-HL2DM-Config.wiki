@@ -22,3 +22,12 @@ All weapons can be equipped without using the weapon selector with a bind:
 Weapon slots should be avoided, if possible.
 
 `slot1` cycles in the order Crowbar > Stun Stick > Phys Gun; which is useful in team games to equip your faction's melee weapon.
+
+# Weapon Interaction
+
+bind "r" "+reload" - Reload your weapon
+bind "z" "toggle_zoom" - Toggle Zoom [Replaces default zoom, as toggling allows shooting while zoomed on all weapons]
+
+bind "MOUSE1" "+attack" - Primary Fire
+bind "MOUSE2" "+attack2" - Secondary Fire
+
