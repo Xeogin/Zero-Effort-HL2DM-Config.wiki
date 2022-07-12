@@ -1,1 +1,1 @@
-Welcome to the HL2DM Community Patch wiki!
+Welcome to the HL2:DM Community Patch wiki!
