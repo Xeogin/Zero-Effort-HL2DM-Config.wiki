@@ -34,9 +34,12 @@ Weapon slots should be avoided, if possible.
 
 ***
 
-### Mess Below!
+## Movement Keys
 
-// Movement Binds
+### Directional Movement
+
+Typically WASD, although ESDF is uncommonly used to allow more keybindings around the movement keys (at the cost of making early numerical & modifier keys more difficult to press).
+
 bind "a" "+moveleft"		// Strafe Left
 bind "d" "+moveright"		// Strafe Right
 bind "s" "+back"			// Move Backward
