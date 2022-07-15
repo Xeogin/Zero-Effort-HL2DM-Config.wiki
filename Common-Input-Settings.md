@@ -64,6 +64,8 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 
 `use weapon_slam` - SLAM (S.L.A.M)
 
+`phys_swap` - Will always switch to the Gravity Gun from other weapons, and to the last weapon used if the Gravity Gun is out already.
+
 # Weapon Interaction
 
 `+reload` - Reload your weapon
@@ -77,7 +79,6 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 `+attack2` - Secondary Fire
 
 `+attack3` - Tertiary Fire; as far as I can tell, it's unused.
-
 
 ***
 
