@@ -155,7 +155,7 @@ bind "F4" "jointeam 1; hud_reloadscheme" 		// Join Spectators + reload HUD (HPH 
 ```
 
 # Utility Binds
-These are commands that aren't directly related to playing, but are still useful. Many of these commands don't need to be aliased in order to toggle them; you can use `bindtoggle` instead (e.g. `bindtoggle "LEFTARROW" "cl_showfps`).
+These are commands that aren't directly related to playing, but are still useful. Many of these commands don't need to be aliased in order to toggle them; you can use `bindtoggle` instead (e.g. `bindtoggle downarrow net_graph 1 0`).
 
 `cl_showfps` - Shows framerate and the current map in the top right corner.
 
