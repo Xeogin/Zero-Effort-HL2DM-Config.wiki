@@ -2,6 +2,14 @@ These are settings that are directly related to how you press buttons.
 
 This page is WIP.
 
+# How Keybinds Work TL;DR
+
+Buttons are bound as **bind button action** - for example, `bind w +forward` will move the player forward. The plus "+" symbol means that the action will be performed as long as as the button is held.
+
+A release state can be executed after a button is held with the minus "-" state; this is only useful for alias creation.
+
+A more in-depth explaination for keybinds and aliases can be found on the [TF2 Wiki](https://wiki.teamfortress.com/wiki/Scripting).
+
 # Mouse Settings
 
 * **sensitivity -** Base mouse sensitivity; lower is more precise, but higher will let you do advanced movement tricks more easily (like circle jumping).
