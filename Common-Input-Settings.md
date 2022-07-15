@@ -86,14 +86,16 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 
 ## Movement Keys
 
-### Directional Movement
+### Basic Directional Movement
 
 Typically WASD, although ESDF is uncommonly used to allow more keybindings around the movement keys (at the cost of making early numerical & modifier keys more difficult to press).
 
-bind "a" "+moveleft"		// Strafe Left
-bind "d" "+moveright"		// Strafe Right
-bind "s" "+back"			// Move Backward
-bind "w" "+forward"			// Move Forward
+`+moveleft` - Strafe Left
+
+`+moveright` - Strafe Right
+
+`+back` - Move Backward
+`+forward` - Move Forward
 bind "SPACE" "+jump"		// Jump
 bind "SHIFT" "+speed" 		// Sprint
 bind "CTRL" "+duck"			// Crouch
