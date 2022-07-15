@@ -18,9 +18,9 @@ A more in-depth explanation for keybinds and aliases can be found on the [TF2 Wi
 
 # Weapon Selection
 
-This is the default number row binds for weapon selection.
-
 # Weapon Slots
+
+This is the default number row binds for weapon selection.
 
 `slot1`: Crowbar > Stun Stick > Phys Gun
 
