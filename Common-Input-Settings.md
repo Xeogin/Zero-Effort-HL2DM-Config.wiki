@@ -64,6 +64,8 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 
 `use weapon_slam` - SLAM (S.L.A.M)
 
+### Special Weapon Switch Exception
+
 `phys_swap` - Will always switch to the Gravity Gun from other weapons, and to the last weapon used if the Gravity Gun is out already.
 
 # Weapon Interaction
