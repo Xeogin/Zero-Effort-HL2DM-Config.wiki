@@ -218,10 +218,10 @@ Gendered player models share the share model, but their faces and skin colour ch
 ## Combine
 Outside of the model change, combine players make different footsteps sounds than Rebels (usually heavy boots noises).
 
-`cl_playermodel models/police.mdl` - Metro Cop
+`cl_playermodel models/police.mdl` - Metro Cop (trivia - the only player model that makes a flatline and radio sound when they die)
 
-`cl_playermodel models/combine_soldier.mdl` - Soldier; blue-gray, with blue eye highlights
+`cl_playermodel models/combine_soldier.mdl` - Soldier; blue-gray, with blue eye highlights (Urban Camo)
 
-`cl_playermodel models/combine_soldier_prisonguard.mdl` - Soldier; blue_cyan, with yellow eye highlights
+`cl_playermodel models/combine_soldier_prisonguard.mdl` - Soldier; blue_cyan, with yellow eye highlights (Nova Prospekt)
 
-`cl_playermodel models/combine_super_soldier.mdl` - Super Soldier; white, with red cyclopes eye
+`cl_playermodel models/combine_super_soldier.mdl` - Super Soldier; white, with red cyclopes eye (Combine insignias)
