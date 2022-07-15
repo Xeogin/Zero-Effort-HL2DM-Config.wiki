@@ -119,11 +119,12 @@ Typically WASD, although ESDF is uncommonly used to allow more keybindings aroun
 
 `+voicerecord` - Push to talk; subject to `sv_alltalk` in team modes. An alias can be created to enable toggle to talk.
 
-// Misc. Binds
-bind "F1" "timeleft" 			// Server countdown until the game ends [Getting the time left this way instead of "!timeleft" is preferred, as it won't send it to other players' chat]
+# Misc. Binds
+`timeleft` - The server's countdown until the current game ends. Unlike the chat command [may or may not be from SourceMod], getting the time left this way instead of saying "!timeleft" won't send the time to other players
 
-bind "`" "toggleconsole" 		// Toggle Console
-bind "TAB" "+showscores" 		// Scoreboard
+`toggleconsole` - Open or close console; tilde "`" by default
+
+`+showscores` - Show scoreboard while held.
 
 // Teamchange Binds
 
