@@ -10,7 +10,7 @@ An action or alias can be bound to one, or as many keys as you want.
 
 Quotes are needed for commands with spaces, or with aliases. `bind g "say Good Game!"`
 
-A more in-depth explanation for keybinds and aliases can be found on the [TF2 Wiki Scripting Article](https://wiki.teamfortress.com/wiki/Scripting).
+A more in-depth explanation for keybinds and aliases can be found on the [TF2 Wiki's Scripting Article](https://wiki.teamfortress.com/wiki/Scripting).
 
 # Mouse Settings
 
