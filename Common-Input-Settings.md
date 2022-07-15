@@ -2,7 +2,7 @@ These are settings that are directly related to how you press buttons.
 
 This page is WIP.
 
-# How Keybinds Work TL;DR
+# How Keybinds Work (Short Version)
 
 Buttons are bound as **bind button action** - for example, `bind w +forward` will move the player forward. The plus "+" symbol means that the action will be performed as long as as the button is held.
 
