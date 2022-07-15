@@ -4,8 +4,7 @@ This page is WIP.
 
 # How Keybinds Work (Short Version)
 
-Buttons are bound as `bind button action` - for example, `bind w +forward` will move the player forward. The plus "+" symbol means that the action will be performed as long as as the button is held.
-
+Buttons are bound with the command `bind button action` - for example, `bind w +forward` will move the player forward. The plus "+" symbol means that the action will be performed as long as as the button is held.
 
 A release state can be executed after a button is held with the minus "-" state; this is only useful for alias creation.
 
