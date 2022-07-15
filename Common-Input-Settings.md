@@ -68,7 +68,9 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 
 ### Special Weapon Switch Exception
 
-`phys_swap` - Will always switch to the Gravity Gun from other weapons, and to the last weapon used if the Gravity Gun is out already.
+`lastinv` - Swap to the last used weapon (and back again)
+
+`phys_swap` - Swap from current held weapon to the Gravity Gun, or to the last used weapon if the Gravity Gun is already held.
 
 # Weapon Interaction
 
