@@ -46,10 +46,30 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 ## Weapon Direct Binds
 
 `use weapon_crowbar` - Crowbar
+
 `use weapon_stunstick` - Stun Stick
+
 `use weapon_physcannon` - Gravity Gun
+
 `use weapon_pistol` - Pistol
+
 `use weapon_357` - .357 Magnum Revolver
+
+`use weapon_smg1` - SMG
+
+`use weapon_ar2` - AR2 (Pulse Rifle)
+
+`use weapon_cubemap` Debug Cubemap/Custom Gun plugin weapon selector
+
+`use weapon_shotgun` - Shotgun
+
+`use weapon_crossbow` - Crossbow
+
+`use weapon_frag` - Thrown Fragmentation Grenade
+
+`use weapon_rpg` - RPG
+
+`use weapon_slam` - SLAM (S.L.A.M)
 
 # Weapon Interaction
 
