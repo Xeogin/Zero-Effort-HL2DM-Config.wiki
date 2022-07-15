@@ -26,7 +26,7 @@ This is the default number row binds for weapon selection.
 
 `slot2`: Pistol > Revolver
 
-`slot3`: SMG > AR2 (Pulse Rifle) > Debug Cubemap / _Custom Guns_ Plugin Weapon Selector
+`slot3`: SMG > AR2 (Pulse Rifle) > Debug Cubemap / [_Custom Guns_ Plugin](https://forums.alliedmods.net/showthread.php?p=2369342) Weapon Selector
 
 `slot4`: Crossbow > Shotgun
 
@@ -52,7 +52,7 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 
 `use weapon_ar2` - AR2 (Pulse Rifle)
 
-`use weapon_cubemap` Debug Cubemap / _Custom Gun_ Plugin Weapon Selector
+`use weapon_cubemap` Debug Cubemap / [_Custom Gun_ Plugin](https://forums.alliedmods.net/showthread.php?p=2369342) Weapon Selector
 
 `use weapon_shotgun` - Shotgun
 
