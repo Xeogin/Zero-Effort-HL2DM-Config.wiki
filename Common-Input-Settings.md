@@ -37,6 +37,8 @@ All weapons can be equipped without using the weapon selector with a bind:
 
 `slot5`: Frag Grenade > RPG > SLAM
 
+`slot6`: Unused in HL2:DM
+
 Once you're familiar with the weapons of Deathmatch, it's recommended to directly bind weapons instead to remove the delay of messing with weapon groups.
 
 # Weapon Interaction
