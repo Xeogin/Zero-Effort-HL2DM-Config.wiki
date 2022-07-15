@@ -112,12 +112,12 @@ Typically WASD, although ESDF is uncommonly used to allow more keybindings aroun
 
 `impulse 201` - Spray Logo
 
-// Communication
-bind "u" "messagemode2" 		// All chat
-bind "y" "messagemode" 			// Team chat
+# Communication
+`messagemode2` - All chat
 
-bind "MOUSE4" "+voicerecord"	// Push to talk
-bind "k" "VoiceToggle"			// Toggle to talk (alias)
+`messagemode` - Team chat
+
+`+voicerecord` - Push to talk; subject to `sv_alltalk` in team modes. An alias can be created to enable toggle to talk.
 
 // Misc. Binds
 bind "F1" "timeleft" 			// Server countdown until the game ends [Getting the time left this way instead of "!timeleft" is preferred, as it won't send it to other players' chat]
