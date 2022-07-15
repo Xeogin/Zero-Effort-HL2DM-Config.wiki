@@ -1,3 +1,13 @@
+# General
+
+## PCGamingWiki Has related articles on how to fix the game if you're having issues
+
+### Related Pages
+
+* [Half-Life 2: Deathmatch](https://www.pcgamingwiki.com/wiki/Half-Life_2:_Deathmatch)
+* [Half-Life 2](https://www.pcgamingwiki.com/wiki/Half-Life_2)
+* [Source (General Issues)](https://www.pcgamingwiki.com/wiki/Engine:Source)
+
 # Scripting
 
 [Team Fortress 2 Wiki Scripting Page](https://wiki.teamfortress.com/wiki/Scripting) - While intended for Team Fortress 2, the TF2 wiki has an excellent guide for configuration script creation, with techniques that apply across all Source Engine games (and anything Quake engine-based, for that matter).
