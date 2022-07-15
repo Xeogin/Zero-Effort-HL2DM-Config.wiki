@@ -14,6 +14,13 @@ The plus "+" symbol means that the action will be performed as long as as the bu
 
 A more in-depth explanation for keybinds and aliases can be found on the [TF2 Wiki's Scripting Article](https://wiki.teamfortress.com/wiki/Scripting).
 
+# Gameplay Preferences
+* `hud_fastswitch 1` - Removes the HUD element that opens a weapon category bind is pressed, causing a delay
+* `hud_quickinfo 0` - Removes the health and ammo counter near the crosshair. Not only does it add extra clutter, it also isn't centered properly
+* `cl_autowepswitch 0` - prevents picking up weapons from the ground, aside from the bug when you pick up ammo for an empty weapon
+* `cl_defaultweapon weapon_frag` - Spawn holding throwable frag grenades instead of the SMG, as it's usually the best starting weapon when comboed with the Gravity Gun Def. "weapon_smg1"
+* `cl_playermodel models/humans/group03/female_01.mdl` - Your preferred player model choice, when available. Unfortunately, the game has a bug where it does not respect this setting (workaround is to use a bind to change it manually)
+
 # Mouse Settings
 
 `sensitivity` - Base mouse sensitivity; lower is more precise, but higher will let you do advanced movement tricks more easily (like circle jumping).
