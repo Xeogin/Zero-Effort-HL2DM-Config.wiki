@@ -216,7 +216,7 @@ Gendered player models share the share model, but their faces and skin colour ch
 `cl_playermodel models/humans/group03/male_09.mdl`
 
 ## Combine
-Outside of the model change, combine players make different footsteps sounds than Rebels (usually heavy boots noises).
+Outside of the model change, combine players make different footsteps sounds than Rebels (heavy boots sounds)
 
 `cl_playermodel models/police.mdl` - Metro Cop (trivia - the only player model that makes a flatline and radio sound when they die)
 
