@@ -159,7 +159,7 @@ These are commands that aren't directly related to playing, but are still useful
 
 `cl_showfps` - Shows framerate and the current map in the top right corner.
 
-`bindtoggle downarrow net_graph 1 0` - Shows network diagnosis information and your current frame rate; useful for diagnosing gameplay issues, especially latency-related.
+`net_graph 1` - Shows network diagnosis information and your current frame rate; useful for diagnosing gameplay issues, especially latency-related.
 
 `cl_showpos` - Shows your current map position, and your player's (or spectating player's) velocity. This is a client-side command, so it may not be accurate in certain situations (e.g. a player's speed is modified by a map).
 
