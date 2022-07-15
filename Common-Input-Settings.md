@@ -6,11 +6,12 @@ This page is WIP.
 
 Buttons are bound as `bind button action` - for example, `bind w +forward` will move the player forward. The plus "+" symbol means that the action will be performed as long as as the button is held.
 
-Quotes are needed for commands with spaces, or with aliases. `bind g "say Good Game!"`
 
 A release state can be executed after a button is held with the minus "-" state; this is only useful for alias creation.
 
 An action or alias can be bound to one, or as many keys as you want.
+
+Quotes are needed for commands with spaces, or with aliases. `bind g "say Good Game!"`
 
 A more in-depth explanation for keybinds and aliases can be found on the [TF2 Wiki Scripting Article](https://wiki.teamfortress.com/wiki/Scripting).
 
