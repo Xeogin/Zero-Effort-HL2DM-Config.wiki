@@ -82,8 +82,6 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 
 `+attack3` - Tertiary Fire; unused (as far as I can tell)
 
-***
-
 ## Movement Keys
 
 ### Basic Directional Movement
@@ -105,11 +103,12 @@ Typically WASD, although ESDF is uncommonly used to allow more keybindings aroun
 
 `+duck` - Crouch; reduces friction until you reach a standstill
 
-// Player Interaction Binds
-bind "e" "+use" 				// Use Key
-bind "t" "impulse 201" 			// Spray Logo
+# Player Interaction Binds
+`+use` - Use key; does not work on props, in spite of making a success noise on usage
 
-bind "MOUSE5" "impulse 100" 	// Flashlight Toggle (on servers with flashlight enabled)
+`impulse 100` - Flashlight Toggle, requires servers to enable it (workaround on disabled servers is to use an alias to toggle `mat_monitorgamma` levels)
+
+`impulse 201` - Spray Logo
 
 // Communication
 bind "u" "messagemode2" 		// All chat
