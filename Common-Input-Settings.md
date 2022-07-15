@@ -99,13 +99,11 @@ Typically WASD, although ESDF is uncommonly used to allow more keybindings aroun
 `+forward` - Move Forward
 
 ### Terrain Navigation Binds
-`+jump` - Jump; it's a good idea to `bind mwheeldown +jump`/`bind mwheelup +jump` for easy bunnyhopping
-bind "SHIFT" "+speed" 		// Sprint
-bind "CTRL" "+duck"			// Crouch
+`+jump` - Jump; it's a good idea to bind jump to your scroll wheel (`bind mwheeldown +jump` or `bind mwheelup +jump`) for easy bunnyhopping
 
-// Mouse Wheel; spamming jump commands
-bind "MWHEELUP" "+jump"		// Scroll Up
-bind "MWHEELDOWN" "+jump"	// Scroll Down
+`+speed` - AUX Power/Sprint; drains with use or underwater
+
+`+duck` - Crouch; reduces friction until you reach a standstill
 
 // Player Interaction Binds
 bind "e" "+use" 				// Use Key
