@@ -27,9 +27,10 @@ All weapons can be equipped without using the weapon selector with a bind:
 
 # Weapon Slots
 
-Weapon slots should be avoided, if possible.
+`slot1`: Crowbar > Stun Stick > Phys Gun
+`slot2`
 
-`slot1` cycles in the order Crowbar > Stun Stick > Phys Gun; which is useful in team games to equip your faction's melee weapon.
+Once you're familiar with the weapons of Deathmatch, it's recommended to directly bind weapons instead to remove the delay of messing with weapon groups.
 
 # Weapon Interaction
 
