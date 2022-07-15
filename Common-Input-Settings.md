@@ -79,8 +79,11 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 
 `toggle_zoom` - Unlike Hold To Zoom, Toggle Zoom allows shooting while firing (an alias can be created to use toggle zoom as a hold-to-toggle)
 
-* bind "MOUSE1" "+attack" - Primary Fire
-* bind "MOUSE2" "+attack2" - Secondary Fire
+`+attack` - Primary Fire
+
+`+attack2` - Secondary Fire
+
+`+attack3` - Tertiary Fire; as far as I can tell, it's unused.
 
 
 ***
