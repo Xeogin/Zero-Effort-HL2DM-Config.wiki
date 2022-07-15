@@ -199,23 +199,23 @@ The character names are taken from the game files (see [here](https://half-life.
 `cl_playermodel models/humans/group03/female_07.mdl`
 
 ### Rebels, Male
-`cl_playermodel models/humans/group03/male_01.mdl`
+`cl_playermodel models/humans/group03/male_01.mdl` - Black (Van)
 
-`cl_playermodel models/humans/group03/male_02.mdl`
+`cl_playermodel models/humans/group03/male_02.mdl` - White (Ted)
 
-`cl_playermodel models/humans/group03/male_03.mdl`
+`cl_playermodel models/humans/group03/male_03.mdl` - Black (Joe)
 
-`cl_playermodel models/humans/group03/male_04.mdl`
+`cl_playermodel models/humans/group03/male_04.mdl` - White (Eric)
 
-`cl_playermodel models/humans/group03/male_05.mdl`
+`cl_playermodel models/humans/group03/male_05.mdl` - Asian (Art)
 
-`cl_playermodel models/humans/group03/male_06.mdl`
+`cl_playermodel models/humans/group03/male_06.mdl` - White (Sandro)
 
-`cl_playermodel models/humans/group03/male_07.mdl`
+`cl_playermodel models/humans/group03/male_07.mdl` - White (Mike)
 
-`cl_playermodel models/humans/group03/male_08.mdl`
+`cl_playermodel models/humans/group03/male_08.mdl` - White (Vance)
 
-`cl_playermodel models/humans/group03/male_09.mdl`
+`cl_playermodel models/humans/group03/male_09.mdl` - White (Erdin)
 
 ## Combine
 Outside of the model change, combine players make different footsteps sounds than Rebels (heavy boots sounds)
