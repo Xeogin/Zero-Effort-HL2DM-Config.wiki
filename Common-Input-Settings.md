@@ -31,7 +31,7 @@ All weapons can be equipped without using the weapon selector with a bind:
 
 `slot2`: Pistol > Revolver
 
-`slot3`: SMG > AR2 (Pulse Rifle) > weapon_cubemap (Custom Guns Plugin only)
+`slot3`: SMG > AR2 (Pulse Rifle) > weapon_cubemap (_Custom Guns_ server plugin only)
 
 `slot4`: Crossbow > Shotgun
 
