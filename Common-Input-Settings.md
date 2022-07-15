@@ -173,3 +173,32 @@ These are commands that aren't directly related to playing, but are still useful
 `cl_showpos` - Shows your current map position, and your player's (or spectating player's) velocity. This is a client-side command, so it may not be accurate in certain situations (e.g. a player's speed is modified by a map).
 
 `hud_reloadscheme` - Reload your HUD; useful if you have frozen HUD elements (or if you use a HPH HUD and want to spectate without health and suit icons).
+
+# Player Model Names
+These are vanilla player model names. Set your player model with `cl_playermodel model_file`
+
+## Rebels
+
+Gendered player models share the share model, but their faces and skin colour changes. Otherwise they are the same
+
+### Rebels, Female
+
+cl_playermodel models/humans/group03/female_01.mdl
+cl_playermodel models/humans/group03/female_02.mdl
+cl_playermodel models/humans/group03/female_03.mdl
+cl_playermodel models/humans/group03/female_04.mdl
+cl_playermodel models/humans/group03/female_05.mdl
+cl_playermodel models/humans/group03/female_06.mdl
+cl_playermodel models/humans/group03/female_07.mdl
+
+### Rebels, Male
+
+cl_playermodel models/humans/group03/male_01.mdl
+cl_playermodel models/humans/group03/male_02.mdl
+cl_playermodel models/humans/group03/male_03.mdl
+cl_playermodel models/humans/group03/male_04.mdl
+cl_playermodel models/humans/group03/male_05.mdl
+cl_playermodel models/humans/group03/male_06.mdl
+cl_playermodel models/humans/group03/male_07.mdl 
+cl_playermodel models/humans/group03/male_08.mdl
+cl_playermodel models/humans/group03/male_09.mdl 
