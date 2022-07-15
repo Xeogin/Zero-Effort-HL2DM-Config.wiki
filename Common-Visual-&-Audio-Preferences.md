@@ -22,6 +22,6 @@ This page is a WIP.
 
 # Misc.
 * `con_enable 1` - Enables the use of the developer console, if it wasn't set as a launch option Def. 0
-* `cl_logofile "materials/vgui/logos/spray_name_here.vtf"` - Spray File [I think this is here due to HL2:DM forgetting it? Can't remember.]
+* `cl_logofile "materials/vgui/logos/spray_name_here.vtf"` - Spray File; HL2:DM possibly forgets it between sessions?
 * `cl_showpluginmessages 1` - Enable a server's plugin text on your screen. They usually are helpful, but they're getting annoying, either disable it via server settings or turn this setting off. Recommended enabled otherwise.
 * `snd_mute_losefocus 1` - Disable game sound if minimised (Stops odd sound behaviours in Windows 10)
