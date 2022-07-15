@@ -1,1 +1,3 @@
 Welcome to the HL2:DM Community Patch wiki!
+
+This Wiki is intended to help customise your game configuration further than the Community Patch presets.
