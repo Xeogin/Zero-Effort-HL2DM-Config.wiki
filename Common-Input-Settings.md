@@ -66,7 +66,7 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 
 `use weapon_slam` - SLAM (S.L.A.M); throwable tripmine
 
-### Special Weapon Switch Exception
+### Previous Weapon Switch Commands
 
 `lastinv` - Swap to the last used weapon (and back again)
 
