@@ -149,7 +149,9 @@ bind "F4" "jointeam 1; hud_reloadscheme" 		// Join Spectators + reload HUD (HPH 
 
 # Utility Binds
 These are commands that aren't directly related to playing, but are still useful.
-`cl_showfps` - Shows framerate and the current map in the top right corner. It's recommended to be called upon using `bindtoggle` instead of an alias (e.g. `bindtoggle "LEFTARROW" "cl_showfps`)
+`cl_showfps` - Shows framerate and the current map in the top right corner.
+
+You don't need to `alias` this command to toggle it; you can use `bindtoggle` instead (e.g. `bindtoggle "LEFTARROW" "cl_showfps`).
 
 bind "DOWNARROW" "GraphToggle" 			// Toggle net_graph alias
 
