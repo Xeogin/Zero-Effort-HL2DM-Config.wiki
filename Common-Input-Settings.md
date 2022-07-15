@@ -17,6 +17,8 @@ A more in-depth explaination for keybinds and aliases can be found on the [TF2 W
 
 # Weapon Selection
 
+## Weapon Slots
+
 All weapons can be equipped without using the weapon selector with a bind:
 
 `bind g "use weapon_frag"`
@@ -40,6 +42,14 @@ All weapons can be equipped without using the weapon selector with a bind:
 `slot6`: Unused in HL2:DM
 
 Once you're familiar with the weapons of Deathmatch, it's recommended to directly bind weapons instead to remove the delay of messing with weapon groups.
+
+## Weapon Direct Binds
+
+`use weapon_crowbar` - Crowbar
+`use weapon_stunstick` - Stun Stick
+`use weapon_physcannon` - Gravity Gun
+`use weapon_pistol` - Pistol
+`use weapon_357` - .357 Magnum Revolver
 
 # Weapon Interaction
 
