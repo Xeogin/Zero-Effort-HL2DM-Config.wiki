@@ -5,7 +5,7 @@ This page is a WIP.
 # Download Settings & Security
 * `cl_disablehtmlmotd 1` - Disables the webpage HTML add-on for Server MOTD's as they can contain annoyances and are vulnerable to browser exploits (e.g. protocol links).
 * `cl_playerspraydisable 1` - Disable viewing player sprays.
-* `cl_downloadfilter mapsonly` - When this value is changed from "all", you'll skip over server downloads that can massively increase join times, but it may break some server features. Choices in descending order: "all", "nosounds", "mapsonly", or "none"
+* `cl_downloadfilter mapsonly` - When this value is changed from "all", you'll skip over server downloads that can massively increase join times, but it may break some server features. Downloads in descending order: "all", "nosounds", "mapsonly", or "none"
 
 # Gameplay Preferences
 * `hud_fastswitch 1` - Removes the HUD element that opens a weapon category bind is pressed, causing a delay Def. 0
