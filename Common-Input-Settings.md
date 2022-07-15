@@ -8,6 +8,8 @@ Buttons are bound as **bind button action** - for example, `bind w +forward` wil
 
 A release state can be executed after a button is held with the minus "-" state; this is only useful for alias creation.
 
+An action or alias can be bound to one, or as many keys as you want.
+
 A more in-depth explanation for keybinds and aliases can be found on the [TF2 Wiki Scripting Article](https://wiki.teamfortress.com/wiki/Scripting).
 
 # Mouse Settings
