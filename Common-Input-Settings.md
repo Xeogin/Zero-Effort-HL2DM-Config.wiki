@@ -216,6 +216,8 @@ Gendered player models share the share model, but their faces and skin colour ch
 `cl_playermodel models/humans/group03/male_09.mdl`
 
 ## Combine
+Outside of the model change, combine players make different footsteps sounds than Rebels (usually heavy boots noises).
+
 `cl_playermodel models/police.mdl` - Metro Cop
 
 `cl_playermodel models/combine_soldier.mdl` - Soldier; blue-gray, with blue eye highlights
