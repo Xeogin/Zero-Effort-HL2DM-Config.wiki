@@ -159,7 +159,3 @@ bind "DOWNARROW" "GraphToggle" 			// Toggle net_graph alias
 `cl_showpos` -Shows your current map position, and your player's (or spectating player's) velocity. This is a client-side command, so it may not be accurate in certain situations (e.g. a player's speed is modified by a map).
 
 `hud_reloadscheme` - Reload your HUD; useful if you have frozen HUD elements (or if you use a HPH and want to spectate).
-
-// SP game commands; these can likely be removed
-bind "F6" "save quick" // Quick Save Def. "F5"
-bind "F9" "load quick" // Quick Load
