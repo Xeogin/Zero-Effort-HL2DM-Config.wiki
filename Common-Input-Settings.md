@@ -139,13 +139,18 @@ In non-team modes, this will switch your player model (and starting melee weapon
 
 ## Change Team and Set Player Model Script
 
-To be done...
+This is a snippet of an alias changing your player model and team.
 
+```
+// Team skin preferences
+alias "rebelModel"		"cl_playermodel models/humans/Group03/female_01.mdl"
+alias "combineModel"	"cl_playermodel models/combine_soldier.mdl"
+
+// Teamchange Binds
 bind "F2" "rebelModel; jointeam 3; kill" 		// Join Rebel Team + change to designated (aliased) rebel skin
-
 bind "F3" "combineModel; jointeam 2; kill" 		// Join Combine Team + change to designated (aliased) combine skin
-
 bind "F4" "jointeam 1; hud_reloadscheme" 		// Join Spectators + reload HUD (HPH workaround)
+```
 
 # Utility Binds
 These are commands that aren't directly related to playing, but are still useful.
