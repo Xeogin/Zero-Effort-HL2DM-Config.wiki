@@ -18,15 +18,7 @@ A more in-depth explaination for keybinds and aliases can be found on the [TF2 W
 
 # Weapon Selection
 
-## Weapon Slots
-
-All weapons can be equipped without using the weapon selector with a bind:
-
-`bind g "use weapon_frag"`
-
-### Special Equip
-
-* phys_swap - Will always switch to the Gravity Gun from other weapons, and to the last weapon used if the Gravity Gun is out already.
+This is the default number row binds for weapon selection.
 
 # Weapon Slots
 
