@@ -16,6 +16,9 @@ This page is a WIP.
 * `mat_hdr_enabled 1` - HDR improves model visibility. 1 or 2 recommended
 * `*mat_monitorgamma 2.2` - Sets gamma (overall brightness) level. "1.6" is the brightest possible without cheats Def. 2.2 [Note: mat_monitorgamma_tv_* commands are more flexible]
 
+# Major Sound Settings
+* `cl_ejectbrass 1` - Bullet weapons eject cases after fired. Disabled in the Community Patch to improve performance, but I find it improves weapon feedback
+
 # Misc.
 * `con_enable 1` - Enables the use of the developer console, if it wasn't set as a launch option Def. 0
 * `cl_logofile "materials/vgui/logos/spray_name_here.vtf"` - Spray File [I think this is here due to HL2:DM forgetting it? Can't remember.]
