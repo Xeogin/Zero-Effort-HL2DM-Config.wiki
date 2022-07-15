@@ -73,8 +73,11 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 
 # Weapon Interaction
 
-* **"+reload" -** Reload your weapon
-* **"toggle_zoom" -** Unlike hold to zoom, Toggle Zoom allows shooting while firing (an alias can be created to use toggle zoom as a hold-to-toggle)
+`+reload` - Reload your weapon
+
+`+zoom` - Hold To Zoom; you cannot fire while zoomed
+
+`toggle_zoom` - Unlike Hold To Zoom, Toggle Zoom allows shooting while firing (an alias can be created to use toggle zoom as a hold-to-toggle)
 
 * bind "MOUSE1" "+attack" - Primary Fire
 * bind "MOUSE2" "+attack2" - Secondary Fire
