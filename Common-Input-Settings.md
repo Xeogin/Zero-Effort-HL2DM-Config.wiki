@@ -36,6 +36,8 @@ This is the default number row binds for weapon selection.
 
 `slot6`: Unused in HL2:DM
 
+The weapon switcher interface can be removed with `hud_fastswitch 1`, while still maintaining functionality. This will let you quickly swap to your team's melee weapon without needing to separately bind both weapons, for example.
+
 Once you're familiar with the weapons of Deathmatch, it's recommended to directly bind weapons instead to remove the delay of messing with weapon groups.
 
 ## Weapon Direct Binds
