@@ -33,7 +33,7 @@ All weapons can be equipped without using the weapon selector with a bind:
 
 `slot2`: Pistol > Revolver
 
-`slot3`: SMG > AR2 (Pulse Rifle) > weapon_cubemap (_Custom Guns_ server plugin only)
+`slot3`: SMG > AR2 (Pulse Rifle) > Debug Cubemap / _Custom Guns_ Plugin Weapon Selector
 
 `slot4`: Crossbow > Shotgun
 
@@ -59,7 +59,7 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 
 `use weapon_ar2` - AR2 (Pulse Rifle)
 
-`use weapon_cubemap` Debug Cubemap/Custom Gun plugin weapon selector
+`use weapon_cubemap` Debug Cubemap / _Custom Gun_ Plugin Weapon Selector
 
 `use weapon_shotgun` - Shotgun
 
