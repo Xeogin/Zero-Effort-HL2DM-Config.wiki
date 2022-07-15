@@ -179,26 +179,47 @@ These are vanilla player model names. Set your player model with `cl_playermodel
 
 ## Rebels
 
-Gendered player models share the share model, but their faces and skin colour changes. Otherwise they are the same
+Gendered player models share the share model, but their faces and skin colour changes. Otherwise they are the same.
 
 ### Rebels, Female
+`cl_playermodel models/humans/group03/female_01.mdl`
 
-cl_playermodel models/humans/group03/female_01.mdl
-cl_playermodel models/humans/group03/female_02.mdl
-cl_playermodel models/humans/group03/female_03.mdl
-cl_playermodel models/humans/group03/female_04.mdl
-cl_playermodel models/humans/group03/female_05.mdl
-cl_playermodel models/humans/group03/female_06.mdl
-cl_playermodel models/humans/group03/female_07.mdl
+`cl_playermodel models/humans/group03/female_02.mdl`
+
+`cl_playermodel models/humans/group03/female_03.mdl`
+
+`cl_playermodel models/humans/group03/female_04.mdl`
+
+`cl_playermodel models/humans/group03/female_05.mdl`
+
+`cl_playermodel models/humans/group03/female_06.mdl`
+
+`cl_playermodel models/humans/group03/female_07.mdl`
 
 ### Rebels, Male
+`cl_playermodel models/humans/group03/male_01.mdl`
 
-cl_playermodel models/humans/group03/male_01.mdl
-cl_playermodel models/humans/group03/male_02.mdl
-cl_playermodel models/humans/group03/male_03.mdl
-cl_playermodel models/humans/group03/male_04.mdl
-cl_playermodel models/humans/group03/male_05.mdl
-cl_playermodel models/humans/group03/male_06.mdl
-cl_playermodel models/humans/group03/male_07.mdl 
-cl_playermodel models/humans/group03/male_08.mdl
-cl_playermodel models/humans/group03/male_09.mdl 
+`cl_playermodel models/humans/group03/male_02.mdl`
+
+`cl_playermodel models/humans/group03/male_03.mdl`
+
+`cl_playermodel models/humans/group03/male_04.mdl`
+
+`cl_playermodel models/humans/group03/male_05.mdl`
+
+`cl_playermodel models/humans/group03/male_06.mdl`
+
+`cl_playermodel models/humans/group03/male_07.mdl`
+
+`cl_playermodel models/humans/group03/male_08.mdl`
+
+`cl_playermodel models/humans/group03/male_09.mdl`
+
+## Combine
+`cl_playermodel models/police.mdl` - Metro Cop
+
+`cl_playermodel models/combine_soldier.mdl` - Soldier; blue-gray, with blue eye highlights
+
+`cl_playermodel models/combine_soldier_prisonguard.mdl` - Soldier; blue_cyan, with yellow eye highlights
+
+`cl_playermodel models/combine_super_soldier.mdl` - Super Soldier; white, with red cyclopes eye
