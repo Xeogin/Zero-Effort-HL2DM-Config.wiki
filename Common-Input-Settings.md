@@ -181,6 +181,8 @@ These are vanilla player model names. Set your player model with `cl_playermodel
 
 Gendered player models share the share model, but their faces and skin colour changes. Otherwise they are the same.
 
+The character names are taken from the game files (see [here](https://half-life.fandom.com/wiki/Citizen))
+
 ### Rebels, Female
 `cl_playermodel models/humans/group03/female_01.mdl`
 
