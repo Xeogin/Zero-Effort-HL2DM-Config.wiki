@@ -129,16 +129,31 @@ Typically WASD, although ESDF is uncommonly used to allow more keybindings aroun
 
 `+showscores` - Show scoreboard while held.
 
-// Teamchange Binds
+# Teamchange Binds
+In non-team modes, this will switch your player model (and starting melee weapon) to the relevant factions.
+
+`jointeam 1` - Spectator
+
+`jointeam 2` - Combine (Blue)
+
+`jointeam 3` - Rebel (Red)
+
+## Change Team and Set Player Model Script
+
+To be done...
 
 bind "F2" "rebelModel; jointeam 3; kill" 		// Join Rebel Team + change to designated (aliased) rebel skin
+
 bind "F3" "combineModel; jointeam 2; kill" 		// Join Combine Team + change to designated (aliased) combine skin
+
 bind "F4" "jointeam 1; hud_reloadscheme" 		// Join Spectators + reload HUD (HPH workaround)
 
-// Utility Binds
-bind "UPARROW" "forceFOV"				// FOV chat command
-bindtoggle "LEFTARROW" "cl_showfps"		// Show framerate + current map
+# Utility Binds
+These are commands that aren't directly related to playing, but are still useful.
+`cl_showfps` - Shows framerate and the current map in the top right corner. It's recommended to be called upon using `bindtoggle` instead of an alias (e.g. `bindtoggle "LEFTARROW" "cl_showfps`)
+
 bind "DOWNARROW" "GraphToggle" 			// Toggle net_graph alias
+
 bindtoggle "RIGHTARROW" "cl_showpos"	// Show map position + velocity (client-side)
 
 // Misc Binds
