@@ -7,14 +7,6 @@ This page is a WIP.
 * `cl_playerspraydisable 1` - Disable viewing player sprays.
 * `cl_downloadfilter mapsonly` - When this value is changed from "all", you'll skip over server downloads that can massively increase join times, but it may break some server features. Downloads in descending order: "all", "nosounds", "mapsonly", or "none"
 
-# Gameplay Preferences
-* `hud_fastswitch 1` - Removes the HUD element that opens a weapon category bind is pressed, causing a delay Def. 0
-* `hud_quickinfo 1` - Removes health and ammo counter near the crosshair, which causes clutter, and also isn't centered Def. 0
-* `cl_autowepswitch 0` - prevents picking up weapons from the ground, aside from the bug when you pick up ammo for an empty weapon Def. 1
-* `cl_defaultweapon weapon_frag` - Spawn holding throwable frag grenades instead of the SMG, as it's usually the best starting weapon when comboed with the Gravity Gun Def. "weapon_smg1"
-* `cl_playermodel models/humans/group03/female_01.mdl` - Your preferred player model choice, when available. Bug: The game does not respect this setting
-* `cl_ejectbrass 1` - Bullet weapons eject cases after fired Def. 1 [Re-enabled]
-
 # Major Graphical Settings
 * `mat_setvideomode 1920 1080 0` - Game resolution (X, Y, Window Mode Off/On Boolean)
 * `mat_antialias 8` - Anti Aliasing Level (MSAA). Higher levels have a higher performance impact.
