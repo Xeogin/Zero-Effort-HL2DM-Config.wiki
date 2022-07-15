@@ -66,7 +66,7 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 
 `use weapon_rpg` - RPG
 
-`use weapon_slam` - SLAM (S.L.A.M)
+`use weapon_slam` - SLAM (S.L.A.M); throwable tripmine
 
 ### Special Weapon Switch Exception
 
@@ -110,7 +110,7 @@ Typically WASD, although ESDF is uncommonly used to allow more keybindings aroun
 # Player Interaction Binds
 `+use` - Use key; does not work on props, in spite of making a success noise on usage
 
-`impulse 100` - Flashlight Toggle, requires servers to enable it (workaround on disabled servers is to use an alias to toggle `mat_monitorgamma` levels)
+`impulse 100` - Flashlight Toggle, requires servers to enable it (workaround on disabled servers - use an alias to toggle `mat_monitorgamma` levels)
 
 `impulse 201` - Your Spray/Logo; set in either the options or with the command `cl_logofile`
 
@@ -154,8 +154,8 @@ These are commands that aren't directly related to playing, but are still useful
 
 You don't need to `alias` this command to toggle it; you can use `bindtoggle` instead (e.g. `bindtoggle "LEFTARROW" "cl_showfps`).
 
-bind "DOWNARROW" "GraphToggle" 			// Toggle net_graph alias
+`net_graph 3` - Shows network diagnosis information and your current frame rate; useful for diagnosing gameplay issues, especially latency-related.
 
-`cl_showpos` -Shows your current map position, and your player's (or spectating player's) velocity. This is a client-side command, so it may not be accurate in certain situations (e.g. a player's speed is modified by a map).
+`cl_showpos` - Shows your current map position, and your player's (or spectating player's) velocity. This is a client-side command, so it may not be accurate in certain situations (e.g. a player's speed is modified by a map).
 
 `hud_reloadscheme` - Reload your HUD; useful if you have frozen HUD elements (or if you use a HPH and want to spectate).
