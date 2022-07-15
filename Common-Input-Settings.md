@@ -181,22 +181,24 @@ These are vanilla player model names. Set your player model with `cl_playermodel
 
 Gendered player models share the share model, but their faces and skin colour changes. Otherwise they are the same.
 
+Rebel player models use lighter boot sounds as footsteps compared to the Combine player models.
+
 The character names are taken from the game files (see [here](https://half-life.fandom.com/wiki/Citizen))
 
 ### Rebels, Female
-`cl_playermodel models/humans/group03/female_01.mdl`
+`cl_playermodel models/humans/group03/female_01.mdl` - White (Joey)
 
-`cl_playermodel models/humans/group03/female_02.mdl`
+`cl_playermodel models/humans/group03/female_02.mdl` - White (Kanisha)
 
-`cl_playermodel models/humans/group03/female_03.mdl`
+`cl_playermodel models/humans/group03/female_03.mdl` - Black (Kim)
 
-`cl_playermodel models/humans/group03/female_04.mdl`
+`cl_playermodel models/humans/group03/female_04.mdl` - Asian (Chau)
 
-`cl_playermodel models/humans/group03/female_05.mdl`
+`cl_playermodel models/humans/group03/female_06.mdl` - White (Naomi)
 
-`cl_playermodel models/humans/group03/female_06.mdl`
+`cl_playermodel models/humans/group03/female_07.mdl` - Black (Lakeetra)
 
-`cl_playermodel models/humans/group03/female_07.mdl`
+Note: female_05.mdl does not exist in the game files.
 
 ### Rebels, Male
 `cl_playermodel models/humans/group03/male_01.mdl` - Black (Van)
