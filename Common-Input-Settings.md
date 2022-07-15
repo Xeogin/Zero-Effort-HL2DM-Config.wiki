@@ -80,7 +80,7 @@ Once you're familiar with the weapons of Deathmatch, it's recommended to directl
 
 `+attack2` - Secondary Fire
 
-`+attack3` - Tertiary Fire; as far as I can tell, it's unused.
+`+attack3` - Tertiary Fire; unused (as far as I can tell)
 
 ***
 
@@ -95,8 +95,11 @@ Typically WASD, although ESDF is uncommonly used to allow more keybindings aroun
 `+moveright` - Strafe Right
 
 `+back` - Move Backward
+
 `+forward` - Move Forward
-bind "SPACE" "+jump"		// Jump
+
+### Terrain Navigation Binds
+`+jump` - Jump; it's a good idea to `bind mwheeldown +jump`/`bind mwheelup +jump` for easy bunnyhopping
 bind "SHIFT" "+speed" 		// Sprint
 bind "CTRL" "+duck"			// Crouch
 
