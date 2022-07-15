@@ -156,10 +156,9 @@ You don't need to `alias` this command to toggle it; you can use `bindtoggle` in
 
 bind "DOWNARROW" "GraphToggle" 			// Toggle net_graph alias
 
-bindtoggle "RIGHTARROW" "cl_showpos"	// Show map position + velocity (client-side)
+`cl_showpos` -Shows your current map position, and your player's (or spectating player's) velocity. This is a client-side command, so it may not be accurate in certain situations (e.g. a player's speed is modified by a map).
 
-// Misc Binds
-bind "F5" "hud_reloadscheme; play weapons\stunstick\spark1.wav" // Refresh HUD elements in case they're stuck; workaround for HPH HUDs
+`hud_reloadscheme` - Reload your HUD; useful if you have frozen HUD elements (or if you use a HPH and want to spectate).
 
 // SP game commands; these can likely be removed
 bind "F6" "save quick" // Quick Save Def. "F5"
