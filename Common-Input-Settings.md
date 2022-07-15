@@ -179,7 +179,7 @@ These are vanilla player model names. Set your player model with `cl_playermodel
 
 ## Rebels
 
-Gendered player models share the share model, but their faces and skin colour changes. Otherwise they are the same.
+Gendered player models share the share model, but the skin will change slightly (faces, clothing, and skin colour). Otherwise they are the same, even their death screams.
 
 Rebel player models use lighter boot sounds as footsteps compared to the Combine player models.
 
@@ -220,7 +220,7 @@ Note: female_05.mdl does not exist in the game files.
 `cl_playermodel models/humans/group03/male_09.mdl` - White (Erdin)
 
 ## Combine
-Outside of the model change, combine players make different footsteps sounds than Rebels (heavy boots sounds)
+Outside of the radically different colour changes, combine players make different footsteps sounds than Rebels (heavy boots sounds)
 
 `cl_playermodel models/police.mdl` - Metro Cop (trivia - the only player model that makes a flatline and radio sound when they die)
 
