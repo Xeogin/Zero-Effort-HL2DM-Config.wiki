@@ -110,7 +110,7 @@ Typically WASD, although ESDF is uncommonly used to allow more keybindings aroun
 
 `impulse 100` - Flashlight Toggle, requires servers to enable it (workaround on disabled servers is to use an alias to toggle `mat_monitorgamma` levels)
 
-`impulse 201` - Spray Logo
+`impulse 201` - Your Spray/Logo; set in either the options or with the command `cl_logofile`
 
 # Communication
 `messagemode2` - All chat
