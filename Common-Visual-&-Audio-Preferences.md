@@ -19,9 +19,9 @@ This page is a WIP.
 
 # Major Sound Settings
 * `cl_ejectbrass 1` - Bullet weapons eject cases after fired. Disabled in the Community Patch to improve performance, but I find it improves weapon feedback
+* `snd_mute_losefocus 1` - Disable game sound if minimised (Stops odd sound behaviours in Windows 10)
 
 # Misc.
 * `con_enable 1` - Enables the use of the developer console, if it wasn't set as a launch option Def. 0
 * `cl_logofile "materials/vgui/logos/spray_name_here.vtf"` - Spray File; HL2:DM possibly forgets it between sessions?
 * `cl_showpluginmessages 1` - Enable a server's plugin text on your screen. They usually are helpful, but they're getting annoying, either disable it via server settings or turn this setting off. Recommended enabled otherwise.
-* `snd_mute_losefocus 1` - Disable game sound if minimised (Stops odd sound behaviours in Windows 10)
