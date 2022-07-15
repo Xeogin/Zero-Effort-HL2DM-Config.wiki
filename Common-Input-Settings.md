@@ -16,7 +16,7 @@ A more in-depth explanation for keybinds and aliases can be found on the [TF2 Wi
 
 `sensitivity` - Base mouse sensitivity; lower is more precise, but higher will let you do advanced movement tricks more easily (like circle jumping).
 
-`m_rawinput 1` - Disables mouse acceleration. This makes every mouse turn you make will always turn the same amount every time.
+`m_rawinput 1` - Disables mouse acceleration. This makes every turn of mouse be the same every time. Highly recommended!
 
 # Weapon Selection
 
