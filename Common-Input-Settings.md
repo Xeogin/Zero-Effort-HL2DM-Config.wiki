@@ -28,7 +28,14 @@ All weapons can be equipped without using the weapon selector with a bind:
 # Weapon Slots
 
 `slot1`: Crowbar > Stun Stick > Phys Gun
-`slot2`
+
+`slot2`: Pistol > Revolver
+
+`slot3`: SMG > AR2 (Pulse Rifle)
+
+`slot4`: Crossbow > Shotgun
+
+`slot5`: Frag Grenade > RPG > SLAM
 
 Once you're familiar with the weapons of Deathmatch, it's recommended to directly bind weapons instead to remove the delay of messing with weapon groups.
 
