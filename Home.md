@@ -1,4 +1,4 @@
-# Welcome to the HL2:DM Community Patch wiki
+# Welcome to the HL2:DM Community Patch Wiki
 
 This Wiki is intended to help customise your Deathmatch game configuration further than the Community Patch presets.
 
