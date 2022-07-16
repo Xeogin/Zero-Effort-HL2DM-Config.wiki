@@ -15,7 +15,7 @@ This page is a WIP.
 * `fps_max 300` - Maximum frame rate the game will render, if possible. This can affect mouse input Def. 300
 * `mat_hdr_enabled 1` - Enables HDR improves model visibility
 * `mat_hdr_level 2` - HDR can improve model visibility; I recommend it on "2"
-* `*mat_monitorgamma 2.2` - Sets gamma (overall brightness) level. "1.6" is the brightest possible without cheats Def. 2.2 [Note: mat_monitorgamma_tv_* is the same thing, but more flexible]
+* `mat_monitorgamma 2.2` - Sets gamma (overall brightness) level. "1.6" is the brightest possible without cheats Def. 2.2 [Note: mat_monitorgamma_tv_* is the same thing, but more flexible]
 
 # Major Sound Settings
 * `cl_ejectbrass 1` - Bullet weapons eject cases after fired. Disabled in the Community Patch to improve performance, but I find it improves weapon feedback
