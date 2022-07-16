@@ -8,13 +8,23 @@ This page is a WIP.
 * `cl_downloadfilter mapsonly` - When this value is changed from "all", you'll skip over server downloads that can massively increase join times, but it may break some server features. Downloads in descending order: "all", "nosounds", "mapsonly", or "none"
 
 # Major Graphical Settings
+
+## Main Settings
 * `mat_setvideomode 1920 1080 0` - Game resolution (X, Y, Window Mode Off/On Boolean)
 * `mat_antialias 8` - Anti Aliasing Level (MSAA). Higher levels have a higher performance impact.
 * `mat_forceaniso 16` - Anisotropic Filtering. Prevents noticeable texture warping. Has a high performance impact
+
+## Framerate Related
 * `mat_vsync 0` - Vsync; prevents screen tearing but negatively affects game input (especially mouse). Highly recommended to be disabled!
 * `fps_max 300` - Maximum frame rate the game will render, if possible. This can affect mouse input Def. 300
+
+## HDR/Bloom
 * `mat_hdr_enabled 1` - Enables HDR improves model visibility
 * `mat_hdr_level 2` - HDR can improve model visibility; I recommend it on "2"
+
+## Gamma
+Gamma is how bright the game is. Note that these commands only work when the game is in fullscreen mode (this excludes borderless fullscreen).
+
 * `mat_monitorgamma 2.2` - Sets gamma (overall brightness) level. "1.6" is the brightest possible without cheats. Requires the game to be ran in full screen mode in order to do anything. Def. 2.2 [Note: mat_monitorgamma_tv_* is the same thing, but more flexible]
 
 # Major Sound Settings
