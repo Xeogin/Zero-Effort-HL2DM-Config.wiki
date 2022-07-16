@@ -1,7 +1,5 @@
 This are the game's main settings that are commonly part of people's autoexec.
 
-This page is a WIP.
-
 # Download Settings & Security
 * `cl_disablehtmlmotd 1` - Disables the webpage HTML add-on for Server MOTD's as they can contain annoyances and are vulnerable to browser exploits (e.g. protocol links).
 * `cl_playerspraydisable 1` - Disable viewing player sprays.
@@ -9,7 +7,7 @@ This page is a WIP.
 
 # Major Graphical Settings
 
-## Main Settings
+## Base Settings
 * `mat_setvideomode 1920 1080 0` - Game resolution (X, Y, Window Mode Off/On Boolean)
 * `mat_antialias 8` - Anti Aliasing Level (MSAA). Higher levels have a higher performance impact.
 * `mat_forceaniso 16` - Anisotropic Filtering. Prevents noticeable texture warping. Has a high performance impact
@@ -25,7 +23,7 @@ This page is a WIP.
 ## Gamma
 Gamma is how bright the game is. Note that these commands only work when the game is in fullscreen mode (this excludes borderless fullscreen).
 
-* `mat_monitorgamma 2.2` - Sets gamma (overall brightness) level. "1.6" is the brightest possible without cheats. Requires the game to be ran in full screen mode in order to do anything. Def. 2.2 [Note: mat_monitorgamma_tv_* is the same thing, but more flexible]
+* `mat_monitorgamma 2.2` - Sets gamma (overall brightness) level. "1.6" is the brightest possible without cheats. Def. 2.2 [Note: mat_monitorgamma_tv_* is the same thing, but more flexible]
 
 # Major Sound Settings
 * `cl_ejectbrass 1` - Bullet weapons eject cases after fired. Disabled in the Community Patch to improve performance, but I find it improves weapon feedback
