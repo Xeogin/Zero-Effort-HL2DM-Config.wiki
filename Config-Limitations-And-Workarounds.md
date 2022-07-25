@@ -15,6 +15,6 @@ High FOVs start to cause issues around 110 FOV @ 16:9.
 
 ## Misc.
 
-* Viewmodel Size - Weapon models can be tweaked client-side with mods. For example, removing them entirely.
+* Viewmodel Size - Weapon models can be tweaked client-side with mods. For example, [removing them entirely](https://gamebanana.com/mods/375037).
 * Hitsounds and/or Killsounds
 * Autohop
