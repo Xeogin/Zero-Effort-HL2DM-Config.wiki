@@ -1,9 +1,9 @@
 # Moddable
 These settings can be tweaked with mods by being installed into the "custom" (`steamapps\common\Half-Life 2 Deathmatch\hl2mp\custom`) folder.
 ## Brightskins
-Made by ryker. Does not currently support team modes.
+Makes players and common player items highlighted in a single, always bright colour. Does not currently support team modes.
 
-https://gamebanana.com/mods/383819
+[Download (GameBanana)](https://gamebanana.com/mods/383819)
 
 # Tweakable With Server Plugins
 Some of these are technically accessible in game, but require the server to allow the console commands to use them (as they've been labelled as a cheat by Valve).
