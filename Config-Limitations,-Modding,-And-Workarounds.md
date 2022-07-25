@@ -11,7 +11,7 @@ Anyway, custom HUDs are very rarely disabled, so mod away!
 
 ### Common Full HUDs
 
-* SMOD - [Link Goes Here]
+* SMod - [Link Goes Here]
 
 ### Common HUD Crosshairs
 
