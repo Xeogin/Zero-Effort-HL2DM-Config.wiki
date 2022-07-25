@@ -6,4 +6,5 @@
 # Other Games
 [mastercomfig](https://mastercomfig.com/) - A Team Fortress 2 optimisation project, and what this project is based from
 [What is lerp/rates for Dummies
+
 ](https://steamcommunity.com/sharedfiles/filedetails/?id=366151973) - A guide on how to understand lerp (client side lag compensation) for all Source Engine games.
