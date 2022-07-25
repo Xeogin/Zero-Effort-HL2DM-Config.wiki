@@ -9,6 +9,10 @@ A program called HPH (by Pred) can be used to build, and customise your HUD usin
 
 Anyway, custom HUDs are very rarely disabled, so mod away!
 
+### Common HUD Crosshairs
+
+* Nate's Crosshairs - [Download (HL2DM University Archive)](https://university.hl2dm.community/Nates%20xhairs.zip)
+
 ## Brightskins
 Makes players and common player items highlighted in a single, always bright colour. Does not currently support team modes.
 
