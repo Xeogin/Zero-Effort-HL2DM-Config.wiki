@@ -18,6 +18,8 @@ Makes players and common player items highlighted in a single, always bright col
 
 Weapon models can be tweaked client-side with mods. For example, [removing them entirely](https://gamebanana.com/mods/375037).
 
+I don't know of any good weapon model packs yet, but I'll link them here when I find them.
+
 # Tweakable With Server Plugins
 Some of these are technically accessible in game, but require the server to allow the console commands to use them (as they've been labelled as a cheat by Valve).
 ## Field of View (FOV)
