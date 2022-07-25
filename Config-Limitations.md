@@ -1,3 +1,10 @@
+# Moddable
+These settings can be tweaked with mods by being installed into the "custom" (`steamapps\common\Half-Life 2 Deathmatch\hl2mp\custom`) folder.
+## Brightskins
+Made by ryker. Does not currently support team modes.
+
+https://gamebanana.com/mods/383819
+
 # Tweakable With Server Plugins
 Some of these are technically accessible in game, but require the server to allow the console commands to use them (as they've been labelled as a cheat by Valve).
 ## Field of View (FOV)
@@ -8,5 +15,6 @@ High FOVs start to cause issues around 110 FOV @ 16:9.
 
 ## Misc.
 
-* Viewmodel Size
+* Viewmodel Size - Weapon models can be tweaked client-side with mods. For example, removing them entirely.
 * Hitsounds and/or Killsounds
+* Autohop
