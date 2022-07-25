@@ -22,6 +22,7 @@ Replaces the default crosshair for all weapons; follow the instructions in the a
 
 ### HPH HUD Crosshairs - [Download (Discord File, Direct Link)](https://cdn.discordapp.com/attachments/655918333371088897/1001182702516580372/HPH_HUD_Crosshairs.ttf)
 Has a large variety of crosshairs, but must be set per weapon (setting crosshairs per weapon and/or outlines will cause a minor flicking glitch - see if it bothers you).
+
 ![image](https://user-images.githubusercontent.com/20581038/180839836-94673ae8-ff7f-4f83-b044-7225fb8d1202.png)
 
 ## Brightskins
