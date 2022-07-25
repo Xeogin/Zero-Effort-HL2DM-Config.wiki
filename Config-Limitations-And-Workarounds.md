@@ -1,5 +1,12 @@
 # Moddable
 These settings can be tweaked with mods by being installed into the "custom" (`steamapps\common\Half-Life 2 Deathmatch\hl2mp\custom`) folder.
+
+Please note that the more complicated client tweaks may be disabled by the server's `sv_pure` settings.
+## HUDS
+Lets you tweak your HUD to your liking, and to get crosshairs that are more visible than the default!
+
+Custom HUDs are very rarely disabled.
+
 ## Brightskins
 Makes players and common player items highlighted in a single, always bright colour. Does not currently support team modes.
 
