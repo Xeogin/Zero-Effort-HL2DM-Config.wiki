@@ -34,5 +34,5 @@ High FOVs start to cause issues around 110 FOV @ 16:9 Aspect Ratio.
 
 ## Misc.
 
-* Autohop - Can technically be macroed, but may be a ban issue for server admins (I don't believe VAC will trigger on this, but I wouldn't risk it).
+* Autohop - Can _technically_ be macroed with AutoHotKey (or peripheral-specific software), but may be a ban issue for server admins (I don't believe VAC will trigger on this, but I wouldn't risk it).
 * Hitsounds and/or Killsounds - This game was released 5 years after Quake 3; it should have been in the game in the first place!
