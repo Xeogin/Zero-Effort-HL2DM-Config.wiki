@@ -15,7 +15,11 @@ Anyway, custom HUDs are very rarely disabled, so mod away!
 
 ### Common HUD Crosshairs
 
+
 ### Nate's Crosshairs - [Download (HL2DM University Archive)](https://university.hl2dm.community/Nates%20xhairs.zip)
+[IMG HERE]
+
+### HPH HUD Crosshairs - [Download (Discord File, Direct Link)](https://cdn.discordapp.com/attachments/655918333371088897/1001182702516580372/HPH_HUD_Crosshairs.ttf)
 ![image](https://user-images.githubusercontent.com/20581038/180839836-94673ae8-ff7f-4f83-b044-7225fb8d1202.png)
 
 
