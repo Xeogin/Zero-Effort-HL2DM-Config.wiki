@@ -114,7 +114,7 @@ Typically WASD, although ESDF is uncommonly used to allow more keybindings aroun
 ### Terrain Navigation Binds
 `+jump` - Jump; it's a good idea to bind jump to your scroll wheel (`bind mwheeldown +jump` or `bind mwheelup +jump`) for easy bunnyhopping
 
-`+speed` - AUX Power/Sprint; drains with use or underwater
+`+speed` - AUX Power/Sprint; drains with use or while underwater
 
 `+duck` - Crouch; reduces friction until you reach a standstill
 
