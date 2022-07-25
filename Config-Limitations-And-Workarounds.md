@@ -7,6 +7,8 @@ Lets you tweak your HUD to your liking, and to get crosshairs that are more visi
 
 Custom HUDs are very rarely disabled.
 
+A program called HPH (by Pred) can be used to build, and customise your HUD using a GUI easily, even offline! [GameBanana Download](https://gamebanana.com/mods/345189)
+
 ## Brightskins
 Makes players and common player items highlighted in a single, always bright colour. Does not currently support team modes.
 
