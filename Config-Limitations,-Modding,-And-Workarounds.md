@@ -25,6 +25,8 @@ Has a large variety of crosshairs, but must be set per weapon (setting crosshair
 
 ![image](https://user-images.githubusercontent.com/20581038/180839836-94673ae8-ff7f-4f83-b044-7225fb8d1202.png)
 
+The default weapon scripts folder is found grouped in `Half-Life 2 Deathmatch\hl2mp\hl2mp_pak_dir.vpk`; you'll need to create a `scripts` folder in `Half-Life 2 Deathmatch\hl2mp\custom\hud_file_name_here`, and copy all weapon_*.txt files into it.
+
 ## Brightskins
 Makes players and common player items highlighted in a single, always bright colour. Does not currently support team modes.
 
