@@ -5,7 +5,7 @@ Please note that the more complicated client tweaks may be disabled by the serve
 ## HUDS
 Lets you tweak your HUD to your liking, and to get crosshairs that are more visible than the default!
 
-A program called HPH (by Pred) can be used to build, and customise your HUD using a GUI easily, even offline! [GameBanana Download](https://gamebanana.com/mods/345189)
+A program called HPH (by Pred) can be used to build, and customise your HUD using a GUI easily, even offline! [Download (GameBanana)](https://gamebanana.com/mods/345189)
 
 Anyway, custom HUDs are very rarely disabled, so mod away!
 
