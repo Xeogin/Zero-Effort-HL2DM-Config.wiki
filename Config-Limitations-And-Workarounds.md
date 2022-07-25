@@ -14,6 +14,10 @@ Makes players and common player items highlighted in a single, always bright col
 
 [Download (GameBanana)](https://gamebanana.com/mods/383819)
 
+## Viewmodel Size
+
+Weapon models can be tweaked client-side with mods. For example, [removing them entirely](https://gamebanana.com/mods/375037).
+
 # Tweakable With Server Plugins
 Some of these are technically accessible in game, but require the server to allow the console commands to use them (as they've been labelled as a cheat by Valve).
 ## Field of View (FOV)
@@ -24,6 +28,5 @@ High FOVs start to cause issues around 110 FOV @ 16:9.
 
 ## Misc.
 
-* Viewmodel Size - Weapon models can be tweaked client-side with mods. For example, [removing them entirely](https://gamebanana.com/mods/375037).
 * Autohop - Can technically be macroed, but may be a ban issue for server admins (I don't believe VAC will trigger on this, but I wouldn't risk it).
 * Hitsounds and/or Killsounds
