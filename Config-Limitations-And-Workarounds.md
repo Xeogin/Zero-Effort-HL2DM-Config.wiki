@@ -16,5 +16,5 @@ High FOVs start to cause issues around 110 FOV @ 16:9.
 ## Misc.
 
 * Viewmodel Size - Weapon models can be tweaked client-side with mods. For example, [removing them entirely](https://gamebanana.com/mods/375037).
-* Hitsounds and/or Killsounds
 * Autohop - Can technically be macroed, but may be a ban issue for server admins (I don't believe VAC will trigger on this, but I wouldn't risk it).
+* Hitsounds and/or Killsounds
