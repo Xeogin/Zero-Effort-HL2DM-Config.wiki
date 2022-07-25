@@ -30,7 +30,7 @@ Some of these are technically accessible in game, but require the server to allo
 
 Can _technically_ be forced by [setting a custom resolution in your graphic's vendors' control panel](https://www.pcgamingwiki.com/wiki/Team_Fortress_2#Field_of_view_.28FOV.29), but can be used to see through walls, so most of the community considers it a cheat.
 
-High FOVs start to cause issues around 110 FOV @ 16:9.
+High FOVs start to cause issues around 110 FOV @ 16:9 Aspect Ratio.
 
 ## Misc.
 
