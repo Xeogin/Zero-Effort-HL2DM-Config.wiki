@@ -19,7 +19,7 @@ This are the game's main settings that are commonly part of people's autoexec.
 ## HDR/Bloom
 * `mat_hdr_enabled 1` - Enabling HDR generally improves model visibility
 * `mat_hdr_level 2` - HDR can improve model in certain situations, but also introduces bloom
-* `mat_bloom_scalefactor_scalar .2` - Adjusts bloom's strength (the post-processing effect that can make things appear overly bright); default is 1
+* `mat_bloom_scalefactor_scalar 0.2` - Adjusts bloom's strength (the post-processing effect that can make things appear overly bright); default is 1
 
 ## Gamma
 Gamma is how bright the game is. Note that these commands only work when the game is in fullscreen mode (this excludes borderless fullscreen).
