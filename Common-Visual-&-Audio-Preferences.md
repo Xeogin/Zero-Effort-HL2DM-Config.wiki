@@ -13,7 +13,7 @@ This are the game's main settings that are commonly part of people's autoexec.
 * `mat_forceaniso 16` - Anisotropic Filtering. Prevents noticeable texture warping. Has a high performance impact
 
 ## Framerate Related
-* `mat_vsync 0` - Vsync; prevents screen tearing but negatively affects game input (especially mouse). Highly recommended to be disabled!
+* `mat_vsync 0` - Vsync; prevents screen tearing but negatively affects game input (especially mouse). Disabling vsync is highly recommended!
 * `fps_max 300` - Maximum frame rate the game will render, if possible. This can affect mouse input Def. 300
 
 ## HDR/Bloom
