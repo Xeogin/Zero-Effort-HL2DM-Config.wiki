@@ -22,7 +22,7 @@ This are the game's main settings that are commonly part of people's autoexec.
 * `mat_bloom_scalefactor_scalar 0.2` - Adjusts bloom's strength (the post-processing effect that can make things appear overly bright); default is 1
 
 ## Gamma
-Gamma is how bright the game is. Note that these commands only work when the game is in exclusive fullscreen mode; windowed, and borderless fullscreen windowed mode will ignore these settings.
+Gamma is how bright the game is. Note that these commands only work when the game is in exclusive fullscreen mode; windowed, and [borderless fullscreen windowed](https://www.pcgamingwiki.com/wiki/Glossary:Borderless_fullscreen_windowed) mode will ignore these settings.
 
 * `mat_monitorgamma 2.2` - Sets gamma (overall brightness) level. "1.6" is the brightest possible without cheats. Def. 2.2 [Note: mat_monitorgamma_tv_* is the same thing, but more flexible]
 
