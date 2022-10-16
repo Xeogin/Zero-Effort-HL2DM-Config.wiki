@@ -174,8 +174,10 @@ These are commands that aren't directly related to playing, but are still useful
 
 `hud_reloadscheme` - Reload your HUD; useful if you have frozen HUD elements (or if you use a HPH HUD and want to spectate without health and suit icons).
 
-# Player Model Names
-These are vanilla player model names. Set your player model with `cl_playermodel model_file`
+# Setting Your Preferred Player Model
+The game does not remember your preferred skin by default, so you'll need to set this either on startup (`autoexec.cfg`/`overrides.cfg`) or use a HUD that fixes it (Jora's Fix, or a HPH-generated HUD).
+
+The command to set your player model is`cl_playermodel model_file`, with _model_file_ being a file path to a valid model.
 
 ## Rebels
 
