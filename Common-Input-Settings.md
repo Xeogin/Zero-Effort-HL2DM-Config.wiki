@@ -177,7 +177,7 @@ These are commands that aren't directly related to playing, but are still useful
 # Setting Your Preferred Player Model
 The game does not remember your preferred skin by default, so you'll need to set this either on startup (`autoexec.cfg`/`overrides.cfg`) or use a HUD that fixes it (Jora's Fix, or a HPH-generated HUD).
 
-The command to set your player model is`cl_playermodel model_file`, with _model_file_ being a file path to a valid model.
+The command to set your player model is `cl_playermodel model_file`, with _model_file_ being a file path to a valid model.
 
 ## Rebel Player Models
 
