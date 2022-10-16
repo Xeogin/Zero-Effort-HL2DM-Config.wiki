@@ -250,7 +250,7 @@ The character names listed below are official, and are taken from the the vanill
 ## Combine Player Models
 Compared to Rebels, Combine player models are radically different compared to the Rebel models.
 * Footsteps are distant, with heavy boot noises.
-* The shotgunner skin variants of the Combine model skins are not available without the use of server plugins
+* The shotgunner Combine skin variants are not available (without the use of server plugins)
 * Only the Metro Cop model makes a flatline radio noise when it dies
 
 Outside of the radically different colour changes, combine players make different footsteps sounds than Rebels (heavy boots sounds)
