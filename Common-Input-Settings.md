@@ -240,6 +240,11 @@ As far as I can tell, outside of the visual changes and death noises (the noise 
 **Note:** _female_05.mdl_ does not exist in the game files.
 
 ## Combine Player Models
+Compared to Rebels, Combine player models are radically different compared to the Rebel models.
+* Footsteps are distant, with heavy boot noises.
+* The Metro Cop makes it's trademark flatline radio noise along with a gasp when it dies
+* The shotgunner skin variants of the Combine model skins are not available without the use of server plugins
+
 Outside of the radically different colour changes, combine players make different footsteps sounds than Rebels (heavy boots sounds)
 
 `cl_playermodel models/police.mdl` - Metro Cop (trivia - the only player model that makes a flatline and radio sound when they die)
