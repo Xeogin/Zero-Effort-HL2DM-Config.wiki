@@ -209,13 +209,9 @@ bind "F4" "jointeam 1; hud_reloadscheme" 		// Join Spectators + reload HUD (HPH 
 
 ## Rebel Player Models
 
-Gendered player models share the share model, but the skin will change slightly (faces, clothing, and skin colour). Otherwise they are the same, even their death screams.
+Gendered player model variants share the share base model, but their appearance will change slightly based on selection; only their faces, ethnicity changes to their skin colour, and minor detailing changes to their clothing are different. Otherwise they are functionally the same, sharing the same Rebel movement sounds; even their death screams aren't personalised to their variant.
 
-Rebel player models use lighter boot sounds as footsteps compared to the Combine player models.
-
-The character names are official, and are taken from the the vanilla game's texture files (and cross-referenced to a [Half-Life wiki](https://half-life.fandom.com/wiki/Citizen)).
-
-As far as I can tell, outside of the visual changes and death noises (the noise sounds in each gender group are all shared between model variants), there isn't anything also changed between them.
+The character names listed below are official, and are taken from the the vanilla game's texture files (and cross-referenced to a [Half-Life wiki](https://half-life.fandom.com/wiki/Citizen)).
 
 ### Rebels, Male
 `cl_playermodel models/humans/group03/male_01.mdl` - Van (Black Skin)
@@ -261,8 +257,8 @@ Outside of the radically different colour changes, combine players make differen
 
 `cl_playermodel models/police.mdl` - Metro Cop
 
-`cl_playermodel models/combine_soldier.mdl` - Soldier; blue-gray, with blue eye highlights (Urban Camo)
+`cl_playermodel models/combine_soldier.mdl` - Combine Soldier; blue-gray, with blue eye highlights (Urban Camo)
 
-`cl_playermodel models/combine_soldier_prisonguard.mdl` - Soldier; blue_cyan, with yellow eye highlights (Nova Prospekt)
+`cl_playermodel models/combine_soldier_prisonguard.mdl` - Combine Soldier; blue_cyan, with yellow eye highlights (Nova Prospekt variant)
 
-`cl_playermodel models/combine_super_soldier.mdl` - Super Soldier; white, with red cyclopes eye (Combine insignias)
+`cl_playermodel models/combine_super_soldier.mdl` - Combine Super Soldier; white, with a single red cyclopes eye (marked with heavy Combine insignias)
