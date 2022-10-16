@@ -2,14 +2,15 @@ These are settings that are directly related to how you press buttons.
 
 # How Keybinds Work (Short Version)
 
-Buttons are bound with the command `bind button action` - for example, `bind w +forward` will move the player forward.
+Buttons are bound with the command `bind keybind action` - for example, `bind w +forward` will move the player forward.
 
-The plus "+" symbol means that the action will be performed as long as as the button is held.
+The plus "+" symbol means that the action will be performed as long as as the button is held, with "-" triggering on the button is released.
 
-## Esoteric Scripting Information
-* A release state can be executed after a button is held with the minus "-" state; this is only useful for alias creation.
-* You cannot have more than held down command "+" per alias.
-* An action or alias can be bound to one, or as many keys as you want.
+## Advanced Scripting Information
+* A key release action can be executed after a button is held with the minus "-" state; while this isn't useful for standard keybinds, this may be useful for alias creation.
+* You cannot have more than actively held-down ("+") command per alias.
+* Both actions and/or aliases can be bound to as many keys as you want.
+* Aliases don't need to be bound in order to be registered.
 * Quotes are needed for commands with spaces, or with aliases. `bind g "say Good Game!"`
 
 A more in-depth explanation for keybinds and aliases can be found on the [TF2 Wiki's Scripting Article](https://wiki.teamfortress.com/wiki/Scripting).
