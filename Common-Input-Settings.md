@@ -187,6 +187,8 @@ Rebel player models use lighter boot sounds as footsteps compared to the Combine
 
 The character names are official, and are taken from the the vanilla game's texture files (and cross-referenced to a [Half-Life wiki](https://half-life.fandom.com/wiki/Citizen)).
 
+As far as I can tell, outside of the visual changes and death noises (the noise sounds in each gender group are all shared between model variants), there isn't anything also changed between them.
+
 ### Rebels, Male
 `cl_playermodel models/humans/group03/male_01.mdl` - Van (Black Skin)
 
