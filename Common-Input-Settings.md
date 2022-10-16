@@ -185,22 +185,7 @@ Gendered player models share the share model, but the skin will change slightly 
 
 Rebel player models use lighter boot sounds as footsteps compared to the Combine player models.
 
-The character names are taken from the game files (see [here](https://half-life.fandom.com/wiki/Citizen))
-
-### Rebels, Female
-`cl_playermodel models/humans/group03/female_01.mdl` - Joey (White Skin)
-
-`cl_playermodel models/humans/group03/female_02.mdl` - Kanisha (White Skin)
-
-`cl_playermodel models/humans/group03/female_03.mdl` - Kim (Black Skin)
-
-`cl_playermodel models/humans/group03/female_04.mdl` - Chau (Asian Skin)
-
-`cl_playermodel models/humans/group03/female_06.mdl` - Naomi (White Skin)
-
-`cl_playermodel models/humans/group03/female_07.mdl` - Lakeetra (Black Skin)
-
-Note: female_05.mdl does not exist in the game files.
+The character names are official, and are taken from the the vanilla game's texture files (and cross-referenced to a [Half-Life wiki](https://half-life.fandom.com/wiki/Citizen)).
 
 ### Rebels, Male
 `cl_playermodel models/humans/group03/male_01.mdl` - Van (Black Skin)
@@ -220,6 +205,21 @@ Note: female_05.mdl does not exist in the game files.
 `cl_playermodel models/humans/group03/male_08.mdl` - Vance (White Skin)
 
 `cl_playermodel models/humans/group03/male_09.mdl` - Erdin (White Skin)
+
+### Rebels, Female
+`cl_playermodel models/humans/group03/female_01.mdl` - Joey (White Skin)
+
+`cl_playermodel models/humans/group03/female_02.mdl` - Kanisha (White Skin)
+
+`cl_playermodel models/humans/group03/female_03.mdl` - Kim (Black Skin)
+
+`cl_playermodel models/humans/group03/female_04.mdl` - Chau (Asian Skin)
+
+`cl_playermodel models/humans/group03/female_06.mdl` - Naomi (White Skin)
+
+`cl_playermodel models/humans/group03/female_07.mdl` - Lakeetra (Black Skin)
+
+Note: female_05.mdl does not exist in the game files.
 
 ## Combine
 Outside of the radically different colour changes, combine players make different footsteps sounds than Rebels (heavy boots sounds)
