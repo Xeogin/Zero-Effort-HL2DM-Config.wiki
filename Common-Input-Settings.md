@@ -1,4 +1,4 @@
-These are settings that are directly related to how you press buttons.
+These are settings that relate to how you control yourself in the game.
 
 # Keybindings Crash Course
 
