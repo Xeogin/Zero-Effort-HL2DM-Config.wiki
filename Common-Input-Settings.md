@@ -1,6 +1,6 @@
 These are settings that are directly related to how you press buttons.
 
-# How Keybinds Work (Short Version)
+# Keybindings Crash Course
 
 Buttons are bound with the command `bind keybind action` - for example, `bind w +forward` will move the player forward.
 
