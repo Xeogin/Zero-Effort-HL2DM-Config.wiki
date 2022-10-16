@@ -195,6 +195,18 @@ The game does not remember your preferred skin by default, so you'll need to set
 
 The command to set your player model is `cl_playermodel model_file`, with _model_file_ being a file path to a valid model.
 
+If you have a preferred model for each faction, you can use an alias to switch teams (if applicable) and your player model in one sweep. An example is below.
+```
+// Team skin preferences
+alias "rebelModel"		"cl_playermodel models/humans/Group03/female_01.mdl"
+alias "combineModel"	"cl_playermodel models/combine_soldier.mdl"
+
+// Teamchange Binds
+bind "F2" "rebelModel; jointeam 3; kill" 		// Join Rebel Team + change to designated (aliased) rebel skin
+bind "F3" "combineModel; jointeam 2; kill" 		// Join Combine Team + change to designated (aliased) combine skin
+bind "F4" "jointeam 1; hud_reloadscheme" 		// Join Spectators + reload HUD (HPH workaround)
+```
+
 ## Rebel Player Models
 
 Gendered player models share the share model, but the skin will change slightly (faces, clothing, and skin colour). Otherwise they are the same, even their death screams.
