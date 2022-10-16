@@ -179,7 +179,7 @@ The game does not remember your preferred skin by default, so you'll need to set
 
 The command to set your player model is`cl_playermodel model_file`, with _model_file_ being a file path to a valid model.
 
-## Rebels
+## Rebel Player Models
 
 Gendered player models share the share model, but the skin will change slightly (faces, clothing, and skin colour). Otherwise they are the same, even their death screams.
 
@@ -223,7 +223,7 @@ As far as I can tell, outside of the visual changes and death noises (the noise 
 
 **Note:** _female_05.mdl_ does not exist in the game files.
 
-## Combine
+## Combine Player Models
 Outside of the radically different colour changes, combine players make different footsteps sounds than Rebels (heavy boots sounds)
 
 `cl_playermodel models/police.mdl` - Metro Cop (trivia - the only player model that makes a flatline and radio sound when they die)
