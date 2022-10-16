@@ -259,6 +259,6 @@ Outside of the radically different colour changes, combine players make differen
 
 `cl_playermodel models/combine_soldier.mdl` - Combine Soldier; blue-gray, with blue eye highlights (Urban Camo)
 
-`cl_playermodel models/combine_soldier_prisonguard.mdl` - Combine Soldier; blue_cyan, with yellow eye highlights (Nova Prospekt variant)
+`cl_playermodel models/combine_soldier_prisonguard.mdl` - Combine Soldier; blue-cyan, with yellow eye highlights (Nova Prospekt variant)
 
 `cl_playermodel models/combine_super_soldier.mdl` - Combine Super Soldier; white, with a single red cyclopes eye (marked with heavy Combine insignias)
