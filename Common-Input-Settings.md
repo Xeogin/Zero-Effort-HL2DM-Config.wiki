@@ -28,7 +28,12 @@ A more in-depth explanation for keybinds and aliases can be found on the [TF2 Wi
 
 `m_rawinput 1` - Disables mouse acceleration. This makes every turn of mouse be the same every time. Highly recommended!
 
-# Weapon Selection
+# Weapon Switching
+
+## General Weapon Binding Tips
+
+* Scroll wheel weapon selection and weapon groups are slower than direct weapon binds, especially with _hud_fastswitch_ disabled (`hud_fastswitch 0`; default game behaviour)
+* You'll be using weapon binds often, so keep these as close to your movement keys as possible for easy access
 
 # Weapon Slots
 
