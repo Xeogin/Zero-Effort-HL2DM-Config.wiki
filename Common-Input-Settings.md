@@ -13,7 +13,7 @@ The plus "+" symbol means that the action will be performed as long as as the bu
 * Aliases don't need to be bound in order to be registered.
 * Quotes are needed for commands with spaces, or with aliases. `bind g "say Good Game!"`
 
-A more in-depth explanation for keybinds and aliases can be found on the [TF2 Wiki's Scripting Article](https://wiki.teamfortress.com/wiki/Scripting).
+A much more in-depth explanation for keybindings, aliases, and common scripts can be found on the [TF2 Wiki's Scripting Article](https://wiki.teamfortress.com/wiki/Scripting).
 
 # Gameplay Preferences
 * `hud_fastswitch 1` - Removes the HUD element that opens a weapon category bind is pressed, causing a delay
