@@ -8,7 +8,7 @@ The plus "+" symbol means that the action will be performed as long as as the bu
 
 ## Advanced Scripting Information
 * A key release action can be executed after a button is held with the minus "-" state; while this isn't useful for standard keybinds, this may be useful for alias creation.
-* You cannot have more than actively held-down ("+") command per alias.
+* You cannot have more than actively held-down (plus) command per alias.
 * Both actions and/or aliases can be bound to as many keys as you want.
 * Aliases don't need to be bound in order to be registered.
 * Quotes are needed for commands with spaces, or with aliases. `bind g "say Good Game!"`
