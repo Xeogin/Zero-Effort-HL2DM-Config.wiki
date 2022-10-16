@@ -28,7 +28,7 @@ A more in-depth explanation for keybinds and aliases can be found on the [TF2 Wi
 
 `m_rawinput 1` - Disables mouse acceleration. This makes every turn of mouse be the same every time. Highly recommended!
 
-# Weapon Switching
+# Weapon Binds
 
 ## General Weapon Binding Tips
 
