@@ -55,7 +55,15 @@ The weapon switcher interface can be removed with `hud_fastswitch 1`, while stil
 
 Once you're familiar with the weapons of Deathmatch, it's recommended to directly bind weapons instead to remove the delay of messing with weapon groups.
 
-## Weapon Direct Binds
+## Direct Weapon Binds
+
+Ideally, the fastest way to equip a weapon is to bind it directly.
+
+For example, if you want to equip a SLAM, `bind 6 use_weapon_slam` will effectively skip past two weapons in it's weapon group selection UI, and also bypass a previously required left-click (`+attack`) to actually confirm the weapon selection (_hud_fastswitch_ is disabled by default).
+
+As you can see, binding a weapon to a key instead will bypass all of that nonsense above, and is very advantous to the point where it should have been a default in the first place ("scrolling weapons is cheating - cheating yourself of a better gaming experience" - TheNewGuy).
+
+It should be noted that while you can create your own custom weapon groups the commands below in an alias, the game will not keep track of what weapons you have in your inventory, which can be an annoyance in between deaths.
 
 `use weapon_crowbar` - Crowbar
 
