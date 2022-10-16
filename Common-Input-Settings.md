@@ -186,38 +186,38 @@ Rebel player models use lighter boot sounds as footsteps compared to the Combine
 The character names are taken from the game files (see [here](https://half-life.fandom.com/wiki/Citizen))
 
 ### Rebels, Female
-`cl_playermodel models/humans/group03/female_01.mdl` - White (Joey)
+`cl_playermodel models/humans/group03/female_01.mdl` - Joey (White Skin)
 
-`cl_playermodel models/humans/group03/female_02.mdl` - White (Kanisha)
+`cl_playermodel models/humans/group03/female_02.mdl` - Kanisha (White Skin)
 
-`cl_playermodel models/humans/group03/female_03.mdl` - Black (Kim)
+`cl_playermodel models/humans/group03/female_03.mdl` - Kim (Black Skin)
 
-`cl_playermodel models/humans/group03/female_04.mdl` - Asian (Chau)
+`cl_playermodel models/humans/group03/female_04.mdl` - Chau (Asian Skin)
 
-`cl_playermodel models/humans/group03/female_06.mdl` - White (Naomi)
+`cl_playermodel models/humans/group03/female_06.mdl` - Naomi (White Skin)
 
-`cl_playermodel models/humans/group03/female_07.mdl` - Black (Lakeetra)
+`cl_playermodel models/humans/group03/female_07.mdl` - Lakeetra (Black Skin)
 
 Note: female_05.mdl does not exist in the game files.
 
 ### Rebels, Male
-`cl_playermodel models/humans/group03/male_01.mdl` - Black (Van)
+`cl_playermodel models/humans/group03/male_01.mdl` - Van (Black Skin)
 
-`cl_playermodel models/humans/group03/male_02.mdl` - White (Ted)
+`cl_playermodel models/humans/group03/male_02.mdl` - Ted (White Skin)
 
-`cl_playermodel models/humans/group03/male_03.mdl` - Black (Joe)
+`cl_playermodel models/humans/group03/male_03.mdl` - Joe (Black Skin)
 
-`cl_playermodel models/humans/group03/male_04.mdl` - White (Eric)
+`cl_playermodel models/humans/group03/male_04.mdl` - Eric (White Skin)
 
-`cl_playermodel models/humans/group03/male_05.mdl` - Asian (Art)
+`cl_playermodel models/humans/group03/male_05.mdl` - Art (Asian Skin)
 
-`cl_playermodel models/humans/group03/male_06.mdl` - White (Sandro)
+`cl_playermodel models/humans/group03/male_06.mdl` - Sandro (White Skin)
 
-`cl_playermodel models/humans/group03/male_07.mdl` - White (Mike)
+`cl_playermodel models/humans/group03/male_07.mdl` - Mike (White Skin)
 
-`cl_playermodel models/humans/group03/male_08.mdl` - White (Vance)
+`cl_playermodel models/humans/group03/male_08.mdl` - Vance (White Skin)
 
-`cl_playermodel models/humans/group03/male_09.mdl` - White (Erdin)
+`cl_playermodel models/humans/group03/male_09.mdl` - Erdin (White Skin)
 
 ## Combine
 Outside of the radically different colour changes, combine players make different footsteps sounds than Rebels (heavy boots sounds)
