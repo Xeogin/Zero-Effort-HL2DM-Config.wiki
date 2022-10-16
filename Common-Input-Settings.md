@@ -221,7 +221,7 @@ As far as I can tell, outside of the visual changes and death noises (the noise 
 
 `cl_playermodel models/humans/group03/female_07.mdl` - Lakeetra (Black Skin)
 
-Note: female_05.mdl does not exist in the game files.
+**Note:** female_05.mdl does not exist in the game files.
 
 ## Combine
 Outside of the radically different colour changes, combine players make different footsteps sounds than Rebels (heavy boots sounds)
