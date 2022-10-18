@@ -261,4 +261,4 @@ Compared to Rebels, Combine player models are radically different compared to th
 
 `cl_playermodel models/combine_super_soldier.mdl` - Combine Super Soldier; a grey-white base colour with a red armband, and a distinguishable & singular red cyclopes eye
 
-**Note:** The shotgun Combine-skin variants are not available without the use of server plugins
+**Note:** The shotgun Combine skin variants are not available without the use of server plugins.
