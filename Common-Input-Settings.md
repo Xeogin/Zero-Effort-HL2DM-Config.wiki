@@ -253,7 +253,7 @@ Compared to Rebels, Combine player models are radically different compared to th
 * Combine player models are much more visually varied than their Rebel counterparts
 * Only the Metro Cop model makes a flatline radio noise when it dies
 
-`cl_playermodel models/police.mdl` - Metro Cop; has a unique white gasmask
+`cl_playermodel models/police.mdl` - Metro Cop; has a unique white gas mask
 
 `cl_playermodel models/combine_soldier.mdl` - Combine Soldier; a muddy blue-gray, with blue eye highlights (Urban Camo)
 
