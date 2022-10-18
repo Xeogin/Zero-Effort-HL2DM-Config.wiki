@@ -250,16 +250,15 @@ The character names listed below are official, and are taken from the the vanill
 ## Combine Player Models
 Compared to Rebels, Combine player models are radically different compared to the Rebel models.
 * Footsteps are distinct from Rebels, with their heavy boot noises instead.
+* Combine player models are much more visually varied than their Rebel counterparts
 * Only the Metro Cop model makes a flatline radio noise when it dies
 
-Outside of the radically different colour changes, combine players make different footsteps sounds than Rebels (heavy boots sounds)
+`cl_playermodel models/police.mdl` - Metro Cop; has a unique white gasmask
 
-`cl_playermodel models/police.mdl` - Metro Cop
+`cl_playermodel models/combine_soldier.mdl` - Combine Soldier; a muddy blue-gray, with blue eye highlights (Urban Camo)
 
-`cl_playermodel models/combine_soldier.mdl` - Combine Soldier; blue-gray, with blue eye highlights (Urban Camo)
+`cl_playermodel models/combine_soldier_prisonguard.mdl` - Combine Soldier; a well-lite blue-cyan outfit, with yellow eye highlights (Nova Prospekt variant)
 
-`cl_playermodel models/combine_soldier_prisonguard.mdl` - Combine Soldier; blue-cyan, with yellow eye highlights (Nova Prospekt variant)
-
-`cl_playermodel models/combine_super_soldier.mdl` - Combine Super Soldier; white, with a single red cyclopes eye (marked with heavy Combine insignias)
+`cl_playermodel models/combine_super_soldier.mdl` - Combine Super Soldier; a grey-white base colour with a red armband, and a distinguishable & singular red cyclopes eye
 
 **Note:** The shotgun Combine-skin variants are not available without the use of server plugins
