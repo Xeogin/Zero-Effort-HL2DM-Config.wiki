@@ -69,7 +69,7 @@ These are commands that aren't directly related to playing but are still useful.
 `net_graph 4` - Shows network diagnosis information and your current frame rate; useful for diagnosing gameplay issues, especially latency-related.
 `timeleft` - The server's countdown until the current game ends.
 
-# Setting Your Preferred Player Model
+# Setting Your Player Model
 The game does not remember your preferred skin by default, so you'll need to set this either on startup (`autoexec.cfg`/`overrides.cfg`) or use a HUD that fixes it (Jora's Fix, or an HPH-generated HUD).
 
 If you have a preferred model for each faction, you can switch teams and your player model in one sweep:
