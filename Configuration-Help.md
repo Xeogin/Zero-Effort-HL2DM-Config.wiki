@@ -1,4 +1,4 @@
-## PCGamingWiki
+# PCGamingWiki
 
 The PCGamingWiki is a project to document PC games and the necessary fixes to run them.
 
