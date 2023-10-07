@@ -1,6 +1,6 @@
 Many aspects of your game client can be tweaked by placing preferred alternative files in the "custom" folder (`steamapps\common\Half-Life 2 Deathmatch\hl2mp\custom`). The only limitations are based on individual server `sv_pure` settings, which will result in your client loading the default file instead.
 
-# HUDS & Crosshairs
+# HUDs & Crosshairs
 
 ## HPH (HL2DM Pred's HUDs)
 [Download (GameBanana)](https://gamebanana.com/mods/345189) - A GUI tool that enables you to easily build and customize HUDs 
