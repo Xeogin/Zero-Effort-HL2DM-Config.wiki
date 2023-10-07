@@ -2,14 +2,11 @@
 These settings can be tweaked with mods by being installed into the "custom" (`steamapps\common\Half-Life 2 Deathmatch\hl2mp\custom`) folder.
 
 Please note that these client tweaks, including only parts of them, may be disabled by a server's `sv_pure` settings.
-## HUDS
+## HUDS & Crosshairs
 Lets you tweak your HUD to your liking, and get crosshairs that are more visible than the default!
 
-A program called HPH (by Pred) can be used to build, and customize your HUD using a GUI easily, even offline! [Download (GameBanana)](https://gamebanana.com/mods/345189)
-
-Anyway, custom HUDs are very rarely disabled, so mod away!
-
-### Common HUD Crosshairs
+### HPH (HL2DM Pred's HUDs) - [Download (GameBanana)](https://gamebanana.com/mods/345189)
+A GUI tool that enables you to easily build and customize HUDs 
 
 ### Nate's Crosshairs - [Download (HL2DM University Archive)](https://university.hl2dm.community/Nates%20xhairs.zip)
 Replaces the default crosshair for all weapons; follow the instructions in the archive to install.
