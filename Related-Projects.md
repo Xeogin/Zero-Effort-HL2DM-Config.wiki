@@ -1,7 +1,8 @@
 [Encyclopedia Deathmatchica](https://steamcommunity.com/sharedfiles/filedetails/?id=2560509566) - A general guide for Half-Life 2: Deathmatch, written by contributors of the HL2:DM Community Patch!
 
-[Pred's HUD Creator (HPH)](https://gamebanana.com/mods/345189) - A GUI tool for easily creating and modifying a custom HUD for HL2:DM
+# PCGamingWiki - A project to document PC games and fixes to help run them.
+* [Half-Life 2: Deathmatch](https://www.pcgamingwiki.com/wiki/Half-Life_2:_Deathmatch)
+* [Half-Life 2](https://www.pcgamingwiki.com/wiki/Half-Life_2)
+* [Source Engine (General Issues Page)](https://www.pcgamingwiki.com/wiki/Engine:Source)
 
-[mastercomfig](https://mastercomfig.com/) - A Team Fortress 2 config optimization project, from which this config is effectively a fork of.
-
-[What is lerp/rates for Dummies](https://steamcommunity.com/sharedfiles/filedetails/?id=366151973) - A guide on how to understand lerp (client side lag compensation) for all Source Engine games.
+[mastercomfig](https://github.com/mastercomfig/mastercomfig/blob/develop/config/mastercomfig/cfg/comfig/comfig.cfg/) - A Team Fortress 2 config optimization project, from which this config is effectively a fork of.
