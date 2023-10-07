@@ -15,9 +15,8 @@ Many aspects of your game client can be tweaked by placing preferred alternative
 
 ![image](https://user-images.githubusercontent.com/20581038/180839836-94673ae8-ff7f-4f83-b044-7225fb8d1202.png)
 
-## TF2 HUD Crosshairs - [GitHub Page](https://github.com/Hypnootize/TF2-HUD-Crosshairs)
-
-Combines a bunch of common Team Fortress 2 HUD crosshairs into one font file. While intended for TF2, these will work in HL2:DM as well.
+## TF2 HUD Crosshairs
+[GitHub Page](https://github.com/Hypnootize/TF2-HUD-Crosshairs) - Combines a bunch of common Team Fortress 2 HUD crosshairs into one font file. While intended for TF2, these will work in HL2:DM as well.
 
 ![image](https://raw.githubusercontent.com/Hypnootize/TF2-Hud-Crosshairs/master/crosshairs/TF2Crosshairs.png)
 
