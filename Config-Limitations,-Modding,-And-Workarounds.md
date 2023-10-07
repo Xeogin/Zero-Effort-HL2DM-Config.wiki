@@ -1,29 +1,28 @@
-# Moddable
 These settings can be tweaked with mods by being installed into the "custom" (`steamapps\common\Half-Life 2 Deathmatch\hl2mp\custom`) folder.
 
 Please note that these client tweaks, including only parts of them, may be disabled by a server's `sv_pure` settings.
-## HUDS & Crosshairs
+# HUDS & Crosshairs
 
-### HPH (HL2DM Pred's HUDs) - [Download (GameBanana)](https://gamebanana.com/mods/345189)
+## HPH (HL2DM Pred's HUDs) - [Download (GameBanana)](https://gamebanana.com/mods/345189)
 A GUI tool that enables you to easily build and customize HUDs 
 
-### Nate's Crosshairs - [Download (HL2DM University Archive)](https://university.hl2dm.community/Nates%20xhairs.zip)
-Replaces the default crosshair for all weapons; follow the instructions in the archive to install.
+## Nate's Crosshairs - [Download (HL2DM University Archive)](https://university.hl2dm.community/Nates%20xhairs.zip)
+Replace the default crosshair for all weapons; follow the instructions in the archive to install.
 
 ![nate_crosshair_preview](https://user-images.githubusercontent.com/20581038/180844769-0016249e-36e1-4748-b521-ae36c972da84.png)
 
-### HPH HUD Crosshairs - [Download (Discord File, Direct Link)](https://cdn.discordapp.com/attachments/655918333371088897/1001182702516580372/HPH_HUD_Crosshairs.ttf)
+## HPH HUD Crosshairs - [Download (Discord File, Direct Link)](https://cdn.discordapp.com/attachments/655918333371088897/1001182702516580372/HPH_HUD_Crosshairs.ttf)
 Has a large variety of crosshairs, but must be set per weapon (setting crosshairs per weapon and/or outlines will cause a minor flickering glitch - see if it bothers you).
 
 ![image](https://user-images.githubusercontent.com/20581038/180839836-94673ae8-ff7f-4f83-b044-7225fb8d1202.png)
 
-### TF2 HUD Crosshairs - [GitHub Page](https://github.com/Hypnootize/TF2-HUD-Crosshairs)
+## TF2 HUD Crosshairs - [GitHub Page](https://github.com/Hypnootize/TF2-HUD-Crosshairs)
 
 Combines a bunch of common Team Fortress 2 HUD crosshairs into one font file. While intended for TF2, these will work in HL2:DM as well.
 
 ![image](https://raw.githubusercontent.com/Hypnootize/TF2-Hud-Crosshairs/master/crosshairs/TF2Crosshairs.png)
 
-#### Weapon Scripts Folder
+## Weapon Scripts Folder
 
 Pre-compiled vanilla weapon scripts folder, with a font fix for the SLAM, Stunstick, and weapon_cubemap scripts (cheat; impulse 81). [Download (Discord, Direct Link)](https://cdn.discordapp.com/attachments/655918333371088897/1001195645484400680/HL2DM_Vanilla_Fixed_Weapon_Scripts.7z)
 
