@@ -3,9 +3,9 @@ These settings can be tweaked with mods by being installed into the "custom" (`s
 
 Please note that the more complicated client tweaks may be disabled by the server's `sv_pure` settings.
 ## HUDS
-Lets you tweak your HUD to your liking, and to get crosshairs that are more visible than the default!
+Lets you tweak your HUD to your liking, and get crosshairs that are more visible than the default!
 
-A program called HPH (by Pred) can be used to build, and customise your HUD using a GUI easily, even offline! [Download (GameBanana)](https://gamebanana.com/mods/345189)
+A program called HPH (by Pred) can be used to build, and customize your HUD using a GUI easily, even offline! [Download (GameBanana)](https://gamebanana.com/mods/345189)
 
 Anyway, custom HUDs are very rarely disabled, so mod away!
 
@@ -38,7 +38,7 @@ Pre-compiled vanilla weapon scripts folder, with a font fix for the SLAM, Stunst
 In the case the link goes down, do the following. The default weapon scripts folder is found grouped in `Half-Life 2 Deathmatch\hl2mp\hl2mp_pak_dir.vpk`; you'll need to create a `scripts` folder in `Half-Life 2 Deathmatch\hl2mp\custom\hud_file_name_here`, and copy all weapon_*.txt files into it.
 
 ## Brightskins
-Makes players and common player items highlighted in a single, always bright colour. Does not currently support team modes.
+Makes players and common player items highlighted in a single, always bright color. Does not currently support team modes.
 
 [Download (GameBanana)](https://gamebanana.com/mods/383819)
 
@@ -49,7 +49,7 @@ Weapon models can be tweaked client-side with mods. For example, [removing them 
 I don't know of any good weapon model packs yet, but I'll link them here when I find them.
 
 # Tweakable With Server Plugins
-Some of these are technically accessible in game, but require the server to allow the console commands to use them (as they've been labelled as a cheat by Valve).
+Some of these are technically accessible in-game, but require the server to allow the console commands to use them (as they've been labeled as a cheat by Valve).
 ## Field of View (FOV)
 
 Can _technically_ be forced by [setting a custom resolution in your graphic's vendors' control panel](https://www.pcgamingwiki.com/wiki/Team_Fortress_2#Field_of_view_.28FOV.29), but can be used to see through walls, so most of the community considers it a cheat.
@@ -58,5 +58,5 @@ High FOVs start to cause issues around 110 FOV @ 16:9 Aspect Ratio.
 
 ## Misc.
 
-* Autohop - Can _technically_ be macroed with AutoHotKey (or peripheral-specific software), but may be a ban issue for server admins (I don't believe VAC will trigger on this, but I wouldn't risk it).
+* Autohop - Can _technically_ be macro'd with AutoHotKey (or peripheral-specific software), but you may kicked/banned from a server for using it depending on the opinion of the server's admin(s).
 * Hitsounds and/or Killsounds - This game was released 5 years after Quake 3; it should have been in the game in the first place!
