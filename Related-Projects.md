@@ -8,4 +8,4 @@ A project to document PC games and fixes to help run them.
 * [Source Engine (General Issues Page)](https://www.pcgamingwiki.com/wiki/Engine:Source)
 
 # mastercomfig
-[GitHub Page](https://github.com/mastercomfig/mastercomfig/blob/develop/config/mastercomfig/cfg/comfig/comfig.cfg/) - A Team Fortress 2 config optimization project, which this config is effectively a forked from.
+[GitHub Page](https://github.com/mastercomfig/mastercomfig/blob/develop/config/mastercomfig/cfg/comfig/comfig.cfg/) - A Team Fortress 2 config optimization project, which this config is effectively forked from.
