@@ -3,7 +3,6 @@ These settings can be tweaked with mods by being installed into the "custom" (`s
 
 Please note that these client tweaks, including only parts of them, may be disabled by a server's `sv_pure` settings.
 ## HUDS & Crosshairs
-Lets you tweak your HUD to your liking, and get crosshairs that are more visible than the default!
 
 ### HPH (HL2DM Pred's HUDs) - [Download (GameBanana)](https://gamebanana.com/mods/345189)
 A GUI tool that enables you to easily build and customize HUDs 
