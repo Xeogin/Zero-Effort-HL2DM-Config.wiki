@@ -20,7 +20,7 @@ A much more in-depth explanation for keybindings, aliases, and common scripts ca
 * Scroll wheel weapon selection and weapon groups are slower than direct weapon binds, especially with _hud_fastswitch_ disabled (`hud_fastswitch 0`; default game behavior)
 * You'll be using weapon binds often, so keep these as close to your movement keys as possible for easy access
 
-# Weapon Slots
+## Weapon Slots
 `slot1`: Crowbar > Stun Stick > Physcannon/Grav Gun
 `slot2`: Pistol > .357 Magnum/Revolver
 `slot3`: SMG > AR2 Pulse Rifle > Debug Cubemap / [_Custom Guns_ Server Plugin](https://forums.alliedmods.net/showthread.php?p=2369342) Weapon Selector
