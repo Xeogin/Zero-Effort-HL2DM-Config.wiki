@@ -1,10 +1,6 @@
-# General
-
 ## PCGamingWiki
 
 The PCGamingWiki is a project to document PC games and the necessary fixes to run them.
-
-### Related PCGW Pages
 
 * [Half-Life 2: Deathmatch](https://www.pcgamingwiki.com/wiki/Half-Life_2:_Deathmatch)
 * [Half-Life 2](https://www.pcgamingwiki.com/wiki/Half-Life_2)
